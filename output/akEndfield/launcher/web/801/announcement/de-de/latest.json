@@ -119,6 +119,15 @@
         "tabName": "Events",
         "announcements": [
           {
+            "base_id": "101",
+            "content": "Tägliche Anmeldung",
+            "jump_url": "https://game.skport.com/endfield/sign-in?header=0&hg_media=launcher&hg_link_campaign=banner&hg_link_name=signin",
+            "start_ts": "1796122800000",
+            "id": "1814",
+            "need_token": false,
+            "pin": 0
+          },
+          {
             "base_id": "97",
             "content": "Operator-Erinnerungen",
             "jump_url": "https://www.skport.com/article?id=2126164255394382042&hg_media=launcher&hg_link_campaign=banner&hg_link_name=MayYouBeWell",
