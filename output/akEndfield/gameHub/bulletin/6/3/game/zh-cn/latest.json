@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "zh-cn",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:zh-cn",
-      "version": "ac17bf961d2035fe8b2326aeab022548",
+      "version": "1c857b8270a7cb4268cec7f689d1e475",
       "onlineList": [
+        {
+          "cid": "4695",
+          "version": 1796289706,
+          "needRedDot": false,
+          "needPopup": false
+        },
         {
           "cid": "3028",
           "version": 1795663193,
@@ -214,8 +220,25 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1796270400,
+      "updatedAt": 1796289707,
       "list": [
+        {
+          "cid": "4695",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1796227200,
+          "focus": 0,
+          "title": "已知问题说明",
+          "header": "「穿越甚大蘑境与你相逢」版本已知问题说明",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261203/6eba1a620a8d9f6f70c68d07d77a1329.png\" data-width=\"1650\" data-height=\"300\" />\n<p>亲爱的管理员：<br />为了帮助各位管理员更顺利地体验游戏内容，现将已知问题进行汇总。在游戏过程中，如管理员遇到相同问题，请您参考对应的解决方式进行处理。<br /><br />▼//游戏已知问题</p>\n<p>· 已知在PC端【设置-性能与画面-帧生成-DLSS Frame Generation】中选择「自动」模式时，可能出现画面卡死等问题。为保证您的游戏体验，我们已暂时关闭「自动」模式，原先选择该模式的管理员将暂时按「2x」生效。</p>\n<p></p>\n<p><span style=\"color: rgb(31, 35, 41);\">目前我们已定位该问题并将尽快修复，由此带来的不便深表歉意。如遇到其他问题，还请管理员通过游戏内客服等方式提供反馈。再次感谢管理员对《明日方舟：终末地》一直以来的关注与支持！</span></p>\n",
+            "linkType": 1
+          }
+        },
         {
           "cid": "3028",
           "type": 0,
