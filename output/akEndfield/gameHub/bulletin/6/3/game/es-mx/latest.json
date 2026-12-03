@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "es-mx",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:es-mx",
-      "version": "ac17bf961d2035fe8b2326aeab022548",
+      "version": "1c857b8270a7cb4268cec7f689d1e475",
       "onlineList": [
+        {
+          "cid": "4695",
+          "version": 1796289706,
+          "needRedDot": false,
+          "needPopup": false
+        },
         {
           "cid": "3028",
           "version": 1795663193,
@@ -214,8 +220,25 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1796270400,
+      "updatedAt": 1796289707,
       "list": [
+        {
+          "cid": "4695",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1796227200,
+          "focus": 0,
+          "title": "Aviso de problemas conocidos",
+          "header": "Aviso de problemas conocidos",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261203/95fe93574dba09dcd131212c015620c8.png\" data-width=\"1650\" data-height=\"300\"><p>Hola, Endministrator:</p><p>Para garantizar que todos disfruten de una experiencia de juego más fluida, recopilamos una lista de los problemas conocidos. Si experimentas alguno de estos problemas mientras juegas, consulta las soluciones correspondientes a continuación.</p><p></p><p>▼// Problemas conocidos</p><p>· Sabemos que existe un problema en la versión para PC por el cual seleccionar [Auto] en [Ajustes - Rendimiento y gráficos - Generación de fotogramas - Generación de fotogramas DLSS] puede causar que el juego se congele. Para garantizar una experiencia amena, por el momento hemos desactivado el modo [Auto]. Los y las Endministrators que ya habían seleccionado este modo tendrán aplicado [2x] por el momento.</p><p></p><p>Si encuentras algún otro problema, envía tus comentarios a través de nuestro servicio de soporte al cliente en el juego u otros canales oficiales.</p><p>Nos disculpamos sinceramente por cualquier inconveniente ocasionado. ¡Gracias nuevamente por tu interés y apoyo continuos a Arknights: Endfield!</p>",
+            "linkType": 1
+          }
+        },
         {
           "cid": "3028",
           "type": 0,

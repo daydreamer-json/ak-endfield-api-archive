@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "de-de",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:de-de",
-      "version": "ac17bf961d2035fe8b2326aeab022548",
+      "version": "1c857b8270a7cb4268cec7f689d1e475",
       "onlineList": [
+        {
+          "cid": "4695",
+          "version": 1796289706,
+          "needRedDot": false,
+          "needPopup": false
+        },
         {
           "cid": "3028",
           "version": 1795663193,
@@ -214,8 +220,25 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1796270400,
+      "updatedAt": 1796289707,
       "list": [
+        {
+          "cid": "4695",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1796227200,
+          "focus": 0,
+          "title": "Hinweis zu bekannten Problemen",
+          "header": "Hinweis zu bekannten Problemen",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261203/b5b6798e173a79eaa6cc6e9daf404e6b.jpg\" data-width=\"1650\" data-height=\"300\"><p>Geschätzter Endministrator,</p><p>um allen ein reibungsloseres Spielerlebnis zu ermöglichen, haben wir eine Liste der derzeit bekannten Probleme zusammengestellt. Wenn du beim Spielen auf eines dieser Probleme stößt, lies bitte die entsprechenden Lösungsvorschläge unten nach.</p><p></p><p>▼// Bekannte Probleme</p><p><span style=\"color: rgb(0, 0, 0);\">· Uns ist ein Problem in der PC-Version bekannt, bei dem die Auswahl von [Autom.] unter [Einstellungen – Leistung &amp; Grafik – Frame Generation – DLSS Frame Generation] dazu führen kann, dass das Spiel einfriert. Um ein flüssiges Spielerlebnis zu gewährleisten, haben wir den Modus [Autom.] vorübergehend deaktiviert. Bei Endministratoren, die diesen Modus zuvor ausgewählt hatten, wird vorübergehend stattdessen [2x] angewendet.</span></p><p></p><p>Wenn du auf weitere Probleme stößt, teile uns dies bitte über unseren Kundendienst im Spiel oder andere offizielle Kanäle mit.</p><p>Wir entschuldigen uns aufrichtig für die entstandenen Unannehmlichkeiten. Vielen Dank für dein anhaltendes Interesse und deine Unterstützung von Arknights: Endfield!</p>",
+            "linkType": 1
+          }
+        },
         {
           "cid": "3028",
           "type": 0,

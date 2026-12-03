@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "ja-jp",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:ja-jp",
-      "version": "ac17bf961d2035fe8b2326aeab022548",
+      "version": "1c857b8270a7cb4268cec7f689d1e475",
       "onlineList": [
+        {
+          "cid": "4695",
+          "version": 1796289706,
+          "needRedDot": false,
+          "needPopup": false
+        },
         {
           "cid": "3028",
           "version": 1795663193,
@@ -214,8 +220,25 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1796210329,
+      "updatedAt": 1796289707,
       "list": [
+        {
+          "cid": "4695",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1796227200,
+          "focus": 0,
+          "title": "不具合について",
+          "header": "「キノコ菌グ！？君との大冒険！」バージョンの既知の不具合について",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261203/e09922587d0920442c1ff91390efdd12.png\" data-width=\"1650\" data-height=\"300\" />\n<p>親愛なる管理人<br /><br />いつも『エンドフィールド』をご愛顧いただき、誠にありがとうございます。<br /></p>\n<p>\n  <span style=\"color: rgb(0, 0, 0);\"><strong>▼//既知の不具合</strong></span>\n</p>\n<p>· PC版の【設定-グラフィック-フレーム生成-DLSS Frame Generation】で「自動」を選択した場合、画面がフリーズするなどの不具合が発生する可能性があります。安定したプレイ環境を確保するため、現在「自動」モードを一時的に無効化しています。「自動」に設定していた場合は、一時的に「2x」が適用されます。</p>\n<p></p>\n<p><span style=\"color: rgb(0, 0, 0);\">現在、本不具合の原因は特定されており、早急に修正対応を進めております。</span><span style=\"color: rgb(31, 35, 41);\">その他の問題が発生した場合は、ゲーム内の「お問い合わせ」等を通じてご報告ください。この度はご不便をおかけしておりますことを深くお詫び申し上げます。引き続き、『アークナイツ：エンドフィールド』をよろしくお願いいたします。</span></p>\n",
+            "linkType": 1
+          }
+        },
         {
           "cid": "3028",
           "type": 0,
