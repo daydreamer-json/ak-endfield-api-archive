@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "zh-tw",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:zh-tw",
-      "version": "3c9d3bb3845aecda9055122b3a9ec651",
+      "version": "8e1f34bd5d20f1a67aecf97bdc25b3c7",
       "onlineList": [
         {
           "cid": "4695",
@@ -89,6 +89,12 @@
         {
           "cid": "6412",
           "version": 1795509990,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
+          "cid": "3026",
+          "version": 1796632833,
           "needRedDot": true,
           "needPopup": false
         },
@@ -238,7 +244,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1796616000,
+      "updatedAt": 1796702400,
       "list": [
         {
           "cid": "4695",
@@ -445,6 +451,23 @@
           "jumpButton": null,
           "data": {
             "html": "<p><span style=\"color: rgb(31, 35, 41);\">親愛的管理員：<br>「致每一個飄遊之願」重構尋訪#1開放期間，6星幹員【潔爾佩塔】獲得機率提升！<br>「飄行申領」重構申領#1開放期間，6星武器【使命必達（施術單元）】獲得機率提升！<br><br><strong>▼//開放時間</strong><br>「穿越甚大蘑境與你相逢」版本更新後 ~ 2026/12/16 11:59（伺服器時間）<br><strong><br>▼//開放條件</strong><br>完成主線任務「第一章 - 進度I - 基地解圍」</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\"><strong>▼//「致每一個飄遊之願」重構尋訪#1說明</strong></span></p><img src=\"https://web-static.hg-cdn.com/upload/image/20261123/c82971abefb662374826aaab28097d44.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(31, 35, 41);\"><strong>■ 尋訪說明</strong><br>「致每一個飄遊之願」重構尋訪中，機率提升的6星幹員為【潔爾佩塔】。在本尋訪中，前120次尋訪必定能獲得6星幹員【潔爾佩塔】，該規則在所有「致每一個飄遊之願」重構尋訪中僅生效1次。該計數將繼承到後續的「致每一個飄遊之願」重構尋訪中。<br><br><strong>■ 尋訪獎勵</strong><br>「致每一個飄遊之願」重構尋訪中，累計達到指定尋訪次數，即可獲得對應獎勵。其中累計的尋訪次數，將繼承至後續的「致每一個飄遊之願」重構尋訪中。<br><br><strong>· 加急招募</strong><br>累計尋訪次數達到30/60/90次時，將分別額外獲得10次加急招募（即分別額外獲得1次免費十連），該規則在所有「致每一個飄遊之願」重構尋訪中僅生效1次。未使用的加急招募，將保留到後續的「致每一個飄遊之願」重構尋訪中。<br><br><strong>· 信物贈禮</strong><br>在所有「致每一個飄遊之願」重構尋訪中，每累計尋訪240次，可額外獲得【潔爾佩塔的信物】×1。該計數將繼承到後續的「致每一個飄遊之願」重構尋訪中。</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//「飄行申領」重構申領#1說明</strong></span></p><img src=\"https://web-static.hg-cdn.com/upload/image/20261123/d71a3be10a590c61b4cc07f0817fd95e.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>■ 申領說明</strong><br>· 「飄行申領」重構申領#1中，機率提升的6星武器為【使命必達（施術單元）】。<br>· 在本申領中，如果連續3次申領均沒有獲得6星武器，則第4次申領必定獲得6星武器。該保底計數僅在「飄行申領」重構申領#1中生效，不會繼承到其他申領（含後續的「飄行申領」重構申領）中。<br>· 在本申領中，如果前7次申領均沒有獲得機率提升的6星武器，則第8次申領必定獲得機率提升的6星武器。該規則在所有「飄行申領」重構申領中僅生效1次。該保底計數將繼承到後續的「飄行申領」重構申領中。<br><br><strong>■ 申領獎勵</strong><br>累計達到指定重構申領次數，即可交替獲得【補充武庫箱·飄行】或【使命必達（施術單元）】。累計的重構申領次數，將繼承到後續的「飄行申領」重構申領中。<br><br>※ Asia伺服器時區：UTC+8<br>※ Americas / Europe伺服器時區：UTC-5<br>※ 更多詳細說明，請前往遊戲內查看。</span></p>",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "3026",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 4,
+          "displayType": "rich_text",
+          "startAt": 1796702400,
+          "focus": 0,
+          "title": "理智補給",
+          "header": "「理智補給」限時活動說明",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261207/a9250375a4fc39eda0816dec1e359e34.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//活動時間</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">2026/12/09 04:00 ~ 2026/12/16 04:00（伺服器時間）</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Asia伺服器時區：UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Americas / Europe伺服器時區：UTC-5</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//活動獎勵</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">活動期間，每日完成指定任務，可獲得【緊急理智加強劑】×4、【理智消耗許可】×8。</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//參與條件</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">完成主線任務「第一章 - 進度Ⅱ - 開拓前路」</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//活動說明</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· 活動期間，每日將固定開放3個理智補給任務，完成任務即可獲得獎勵。</span></p><p><span style=\"color: rgb(0, 0, 0);\">· 每日的理智補給任務將於次日04:00（伺服器時間）更新，請管理員及時領取獎勵。</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※ 更多活動詳細說明，請前往遊戲內【活動中心】查看。</span></p>",
             "linkType": 1
           }
         },
