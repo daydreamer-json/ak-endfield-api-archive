@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "it-it",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:it-it",
-      "version": "fc9d4deb9b45edd82fcc9b354fb76187",
+      "version": "073e1baba3306eafe8d8e40a60aa2b7f",
       "onlineList": [
+        {
+          "cid": "9841",
+          "version": 1796625105,
+          "needRedDot": true,
+          "needPopup": false
+        },
         {
           "cid": "0776",
           "version": 1796958210,
@@ -214,8 +220,25 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1797087600,
+      "updatedAt": 1797220800,
       "list": [
+        {
+          "cid": "9841",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1797220800,
+          "focus": 0,
+          "title": "Guardie dei lavoratori: appello",
+          "header": "Evento con ricompense [Guardie dei lavoratori: appello]",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261207/f735a04ee4660805b9f38153fc6c0845.png\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Periodo dell'evento<br></strong>16 dicembre 2026 alle 12:00 (fuso orario del server) - Prima dell'aggiornamento e della manutenzione della versione<br><br><strong>▼// Requisiti per partecipare<br></strong>Aver completato la missione principale [Capitolo I - Elaborazione I: Sotto assedio]<br><br><strong>▼// Dettagli dell'evento<br></strong>· Durante l'evento, accedi al gioco e partecipa a diverse modalità di gioco per ricevere ricompense.<br>· Le ricompense dell'evento includono: la nuova operatrice da 5★ [Mimino], 5 [gettoni di Mimino] e 6 nuove armi [Stella del domani (pistola pesante)] da 5★.<br><br>※ Fuso orario del server Asia: UTC+8<br>※ Fuso orario del server Americas / Europe: UTC-5<br>※ Per maggiori dettagli sull'evento, consulta il [Centro eventi] nel gioco.</span></p>",
+            "linkType": 1
+          }
+        },
         {
           "cid": "0776",
           "type": 0,
