@@ -6433,5 +6433,39 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-16T20:23:02.459+00:00",
+    "req": {
+      "appCode": "YDUTE5gscDZ229CW",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "0JZrgEJ21r1lBwTl",
+      "platform": "PlayStation"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-6",
+          "path": "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/PlayStation/main/12641590-6_GzV4thkChsAWbExg/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-6",
+          "path": "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/PlayStation/initial/12641590-6_y8oVO9kQBsNlR3Ay/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-6_main_12641590-6",
+      "patch_index_path": "",
+      "domain": "https://beyond.hg-cdn.com",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "MPh10VxY7ZAUohmkOy4/eoZUbWzBruXh9KFbLGSiyC/sWKl3lXBc84nTLSLa/DnikPCQLCaCjiSrtVmKwIjhCA=="
+        }
+      ]
+    }
   }
 ]
