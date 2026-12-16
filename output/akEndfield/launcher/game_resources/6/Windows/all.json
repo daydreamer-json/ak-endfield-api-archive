@@ -5973,5 +5973,39 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-16T17:32:28.202+00:00",
+    "req": {
+      "appCode": "YDUTE5gscDZ229CW",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "0JZrgEJ21r1lBwTl",
+      "platform": "Windows"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/main/12641590-7_SMWgruhF0pO8icdh/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/Windows/initial/12641590-7_CcKRBZdQqk4r23Qy/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hg-cdn.com",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "hQxhMnShJD8dR9IDO3cOkbnrq8tKLcnqr31Q7j55u6dU7lkLQY5pHW6y12rglATLxr6KKnp5HQqZGGzs3Pp7Hg=="
+        }
+      ]
+    }
   }
 ]
