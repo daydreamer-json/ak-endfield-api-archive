@@ -9657,5 +9657,73 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-17T20:32:19.293+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Windows"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/12641590-7_bYM6vVl5u35k1OF7/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/12641590-7_JqEQMxc3OSMzRaSy/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "Kl0nPj47AVYpc+2KWJeEetxgx9uEgSxW4LJr4SBqdsrHZY+vqwjo5GUdXCqMa0bqjeDm1rNPj+GYG6Aoo0bIkA=="
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-12-17T20:42:33.490+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Windows"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/12641590-7_bYM6vVl5u35k1OF7/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/12641590-7_JqEQMxc3OSMzRaSy/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "iAdW5HDaWfsTvColyQ7atajHSf7kgQqADp8oa9g5rtRpKq8kegnDbvpy8J1C7kgYXUmkeFRTkNreL2pX878EeQ=="
+        }
+      ]
+    }
   }
 ]
