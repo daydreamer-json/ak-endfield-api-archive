@@ -12637,5 +12637,73 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-18T18:42:10.409+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "iOS"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/iOS/main/12641590-6_HFKraBMmXVhDvXEq/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/iOS/initial/12641590-6_JVNwyupSOZkizPKB/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-6_main_12641590-6",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "V6zX1j3PmvCENcRhjUrWVjT0NTUmsX+5urMQX0rRt7GWap4Ona0KmYsbYQ7mJnLXGKz1tIhqe7CPymN5dQlA9w=="
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-12-18T18:52:19.888+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "iOS"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/iOS/main/12641590-6_HFKraBMmXVhDvXEq/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/iOS/initial/12641590-6_JVNwyupSOZkizPKB/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-6_main_12641590-6",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "GDiWcEOqnlIXa7D2LF72nzzwHWjRKLaCD0hzo7ivn/m23AbHwllnoTuxySzLJ0Q8GZ8vXbDEh0n7pKso/k2Ktw=="
+        }
+      ]
+    }
   }
 ]
