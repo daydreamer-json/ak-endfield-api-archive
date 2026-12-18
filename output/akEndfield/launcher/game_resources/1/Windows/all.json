@@ -10235,5 +10235,73 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-18T00:27:17.171+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Windows"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/12641590-7_bYM6vVl5u35k1OF7/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/12641590-7_JqEQMxc3OSMzRaSy/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "aH38EpDYt85Sr4F0z32edCE4UtVJvAj4jM4KIrB4civegMoG/Z7/kVoxrXUYUudMAAn97KiNMbpMRv5ub/geoQ=="
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-12-18T00:37:26.013+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Windows"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/12641590-7_bYM6vVl5u35k1OF7/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/12641590-7_JqEQMxc3OSMzRaSy/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "FUOzk60pqMSGYTZ3N+GdgLnqMtn6puXJN5yFAhNxpaTEOeKdvLm+4WXolKXfwWERMvdsPQODIZu9YPukWGhXlg=="
+        }
+      ]
+    }
   }
 ]
