@@ -12853,5 +12853,73 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-18T17:02:09.700+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Android"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12641590-7_uGNh7Oqquj3mkB56/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12641590-7_0CgSA7b2yGavluh7/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "gsoGT5n5xfWmJqvTcZUwQBJyt1+pOGd+jVnnQzWjSlwQ+jNqGFDnJdULJzJk2cupslOOLGyK0+X5zU+MGJVHZQ=="
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-12-18T17:12:26.196+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Android"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12641590-7_uGNh7Oqquj3mkB56/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-7",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12641590-7_0CgSA7b2yGavluh7/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-7_main_12641590-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "uroAGkMG6GBacM4U2Q5MmOwH7gsAPCPi/2iwkWUxWEu9zNv5IBcCf3EQumbSWCf/5OzNdoLH82l26J4f/HB1Ww=="
+        }
+      ]
+    }
   }
 ]
