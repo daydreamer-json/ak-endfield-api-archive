@@ -12411,5 +12411,73 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2026-12-18T17:34:17.239+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "PlayStation"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/PlayStation/main/12641590-6_nmDbuAp85w4MygUM/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/PlayStation/initial/12641590-6_UAhXKpMA8oNMahJt/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-6_main_12641590-6",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "aWTG0qmDplNFnZ/qcVNOxOg8QqHoryMgxnvJcxzirv3S+atY7gNX2pWWJ2ijAgvG0OhC/r8b1O0RGzpCuoogmg=="
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-12-18T17:44:26.424+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "PlayStation"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/PlayStation/main/12641590-6_nmDbuAp85w4MygUM/files"
+        },
+        {
+          "name": "initial",
+          "version": "12641590-6",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/PlayStation/initial/12641590-6_UAhXKpMA8oNMahJt/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_12641590-6_main_12641590-6",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "KwmBs8dos8Pa63vdKO9UAjqFdAGhHthxMyEExnDRoXP33JXz0zjs7XzldozPcn13dOceMSoqblQTdNkN7Ev5nQ=="
+        }
+      ]
+    }
   }
 ]
