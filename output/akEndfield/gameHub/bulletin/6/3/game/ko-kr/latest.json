@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "ko-kr",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:ko-kr",
-      "version": "3c35dc667e9d2c1cdd90ccf6388d8cc5",
+      "version": "54988a1a5e4e02e082b7c4770e5e24d6",
       "onlineList": [
         {
           "cid": "1307",
@@ -75,6 +75,12 @@
           "needPopup": false
         },
         {
+          "cid": "3024",
+          "version": 1797917235,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "3025",
           "version": 1797319767,
           "needRedDot": true,
@@ -93,8 +99,8 @@
           "needPopup": false
         },
         {
-          "cid": "7263",
-          "version": 1795509983,
+          "cid": "0775",
+          "version": 1797842468,
           "needRedDot": true,
           "needPopup": false
         },
@@ -123,20 +129,8 @@
           "needPopup": false
         },
         {
-          "cid": "2188",
-          "version": 1795500657,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "6417",
           "version": 1797410671,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "4691",
-          "version": 1797415629,
           "needRedDot": true,
           "needPopup": false
         },
@@ -171,12 +165,6 @@
           "needPopup": false
         },
         {
-          "cid": "7260",
-          "version": 1796092693,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "2185",
           "version": 1795772416,
           "needRedDot": true,
@@ -185,12 +173,6 @@
         {
           "cid": "5505",
           "version": 1795502336,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "1364",
-          "version": 1795517752,
           "needRedDot": true,
           "needPopup": false
         },
@@ -238,7 +220,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1797609540,
+      "updatedAt": 1797998400,
       "list": [
         {
           "cid": "1307",
@@ -407,6 +389,24 @@
           }
         },
         {
+          "cid": "3024",
+          "format": "list",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 2,
+          "displayType": "rich_text",
+          "startAt": 1797994800,
+          "focus": 0,
+          "title": "버전 관련 설문지",
+          "header": "「뜻밖의 만남, 버섯 동산 대모험」 버전 관련 설문지",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261222/0300dd2465a1cb5e8c50ab7c1e850960.png\" data-width=\"1650\" data-height=\"300\"><p>안녕하세요, 관리자님!<br>「명일방주: 엔드필드」에 대한 의견과 피드백을 더 원활하게 수집하기 위해 설문지를 발송해 드릴 예정입니다. 관리자님들의 실제 플레이 소감을 바탕으로 설문지를 작성하여 여러분의 소중한 의견을 보내주시기 바랍니다. 설문지를 제출하시면 메일을 통해 [오로베릴]×300을 설문조사 감사 선물로 지급해 드립니다.<br><br><strong>▼//설문지 발송 조건</strong><br>[메일함] 기능 잠금 해제<br><br><strong>▼//설문지 발송 시간</strong><br>2026/12/24 12:00(UTC+8)<br><br><strong>▼//설문지 작성 방법</strong><br>설문지 발송 후, [메일함]에서 「뜻밖의 만남, 버섯 동산 대모험」 버전 관련 설문지를 확인할 수 있습니다. [설문지 작성하기]를 눌러 소중한 의견을 작성해 주시기 바랍니다.<br>※ 제출한 설문지는 수정이 불가하오니 신중하게 작성해 주시기 바랍니다.<br><br>설문지가 게임 진행 상황을 정확하게 반영할 수 있도록 설문조사 메일에는 유효 기간이 있습니다. 설문지는 약 3~5분이 소요되며, 소중한 시간을 내어 많은 참여 부탁드립니다.<br><br>관리자님이 제공해 주신 소중한 의견은 프로젝트 팀이 게임 콘텐츠를 더욱 발전시키는 데 큰 도움이 됩니다. 앞으로도 관리자님의 피드백을 바탕으로 더욱 완성도 높은 「명일방주: 엔드필드」를 만들고, 보다 더 나은 게임 서비스를 제공해 드리기 위해 항상 최선을 다하겠습니다.<br><br>「명일방주: 엔드필드」에 지속적인 관심과 성원을 보내주신 관리자님들께 다시 한번 진심으로 감사드립니다!<br></p>",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "3025",
           "format": "list",
           "type": 0,
@@ -461,20 +461,20 @@
           }
         },
         {
-          "cid": "7263",
+          "cid": "0775",
           "format": "list",
           "type": 0,
           "tab": "events",
           "orderType": 1,
-          "orderWeight": 2,
+          "orderWeight": 3,
           "displayType": "rich_text",
-          "startAt": 1795561200,
+          "startAt": 1797912000,
           "focus": 0,
-          "title": "「모루, 배낭, 그리고 벌꿀」\\n특별 허가 헤드헌팅",
-          "header": "「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅",
+          "title": "정리자! 선물을 관리할 시간이야!",
+          "header": "「정리자! 선물을 관리할 시간이야!」 흥미 이벤트 안내",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/65ee6befcfae80315fd7d5d9de0acbfa.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">안녕하세요, 관리자님!<br>「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅 개방 기간에, 6성 오퍼레이터 [케르]의 획득 확률이 증가합니다!<br>또한 「들판의 모험」 기간 한정 출석 체크 이벤트가 함께 개방됩니다. 누적 출석 체크 시 [들판의 모험 헤드헌팅 허가증]×5 등 다양한 보상을 획득할 수 있으며, [통합 징표 거래]에서 [들판의 모험 헤드헌팅 허가증]을 할인 가격으로 교환할 수도 있습니다. 동시에 「작전 훈련」 오퍼레이터 체험 이벤트가 개방됩니다.<br><br>▼//<strong>「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅 안내</strong><br>· 개방 시간: 「뜻밖의 만남, 버섯 동산 대모험」 버전 업데이트 후 ~ 2026/12/23 11:59(서버 시간)<br>· 개방 조건: 메인 임무 「1장 - 프로세스 I - 기지 구출」 완료<br>· 「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅에서 확률 증가 6성 오퍼레이터: [케르]<br>· 「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅에서 획득 가능 6성 오퍼레이터 목록: 케르/명하/사/엠버/여풍/아델리아/라스트 라이트/포그라니치니크<br>· 「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅에서는 [들판의 모험 헤드헌팅 허가증], [특별 허가 헤드헌팅 허가증] 또는 [오로베릴]을 사용하여 헤드헌팅을 진행할 수 있습니다.<br>※ 「특별 허가 헤드헌팅」의 확률 증가 6성 오퍼레이터는 「특별 허가 헤드헌팅」 3회 종료 후, 전체 「특별 허가 헤드헌팅」의 획득 가능 오퍼레이터 목록에서 제외됩니다. 제외 후, 확률 증가 6성 오퍼레이터는 「기초 헤드헌팅」에 추가되지 않습니다.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">▼//<strong>「특별 허가 헤드헌팅」 보상</strong><br>「모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅에서 지정된 헤드헌팅 누적 횟수에 도달하면 해당하는 보상을 획득할 수 있습니다.<br>■<strong>&nbsp;긴급 모집</strong><br>· 누적 30회 헤드헌팅 시 추가로 10회 긴급 모집(즉, 1회 무료 10연속 헤드헌팅)을 획득합니다. 이는 이번 「특별 허가 헤드헌팅」 기간에만 유효하고, 다른 헤드헌팅으로 이월되지 않습니다.<br>· 긴급 모집의 오퍼레이터 획득 확률은 이번 「특별 허가 헤드헌팅」의 기본 확률과 동일하며, 긴급 모집으로 지급되는 10연속 헤드헌팅은 천장을 통해 반드시 5성 이상의 오퍼레이터를 획득할 수 있습니다.<br>· 긴급 모집으로 지급되는 무료 10연속 헤드헌팅은 이번 또는 다른 「특별 허가 헤드헌팅」의 천장 횟수에 집계되지 않으며, 「특별 허가 헤드헌팅」 보상 획득에 필요한 누적 헤드헌팅 횟수에도 포함되지 않습니다.<br>■<strong>&nbsp;헤드헌팅 정보서</strong><br>· 누적 60회 헤드헌팅 시 추가로 [헤드헌팅 정보서]×1개를 획득합니다.<br>· [헤드헌팅 정보서]는 조건 충족 시 귀중품 창고로 자동 지급됩니다. 다음 「특별 허가 헤드헌팅」 개방 후, [헤드헌팅 정보서]는 자동으로 해당 「특별 허가 헤드헌팅」의 전용 헤드헌팅 허가증×10개로 전환되며, 이 헤드헌팅 허가증은 해당 헤드헌팅 종료 후 효력을 상실합니다.<br>■<strong>&nbsp;증표의 선물</strong><br>· 각 「특별 허가 헤드헌팅」에서 누적 240회 헤드헌팅 시마다 추가로 [해당 헤드헌팅의 확률 증가 6성 오퍼레이터의 증표]×1개를 획득합니다.<br><br>▼//<strong>무기고 징표 안내</strong><br>헤드헌팅을 통해 오퍼레이터를 획득할 때마다 [무기고 징표]도 함께 획득합니다.<br>· 6성 오퍼레이터 획득 시 [무기고 징표]×2,000개를 획득합니다.<br>· 5성 오퍼레이터 획득 시 [무기고 징표]×200개를 획득합니다.<br>· 4성 오퍼레이터 획득 시 [무기고 징표]×20개를 획득합니다.<br>※ [무기고 징표]는 [구매 센터 - 무기고 거래소]에서 사용할 수 있습니다.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">모루, 배낭, 그리고 벌꿀」 특별 허가 헤드헌팅 개방 기간에 아래 콘텐츠가 함께 개방됩니다.<br>▼//<strong>「들판의 모험」 기간 한정 출석 체크 이벤트</strong><br>누적 7일 출석 체크 시, [들판의 모험 헤드헌팅 허가증]×5 등의 다양한 보상을 획득할 수 있습니다.<br><br>▼//<strong>「작전 훈련」 오퍼레이터 체험 이벤트</strong><br>6성 오퍼레이터 [케르]의 「작전 훈련」 오퍼레이터 체험 이벤트가 개방됩니다. 체험용 오퍼레이터가 포함된 고정 팀 편성으로 지정된 스테이지를 진행할 수 있으며, 완료 후 [오로베릴]×100, [무기고 방어구 상자], [존속의 흔적] 등 보상을 수령할 수 있습니다. 그중 [무기고 방어구 상자]에는 해당 체험용 오퍼레이터에게 적합한 정밀 단조가 최대치로 적용된 60레벨 세트 장비가 포함됩니다.<br><br>▼//<strong>[통합 징표 거래] 특별 안내</strong><br>[징표 교환소]에서 기간 한정 할인 상품을 구매할 수 있습니다. [통합 징표]를 소모하여 [들판의 모험 헤드헌팅 허가증]×5 등 아이템을 구매할 수 있습니다.<br><br>※ Asia 서버 시간: UTC+8<br>※ Americas / Europe 서버 시간: UTC-5<br>※ 헤드헌팅과 관련된 자세한 안내는 게임 내 [헤드헌팅]에서 확인해 주시기 바랍니다.<br>※ 이벤트와 관련된 자세한 안내는 게임 내 [이벤트 센터]에서 확인해 주시기 바랍니다.<br>※ [통합 징표 거래]와 관련된 자세한 안내는 게임 내 [구매 센터]에서 확인해 주시기 바랍니다.<br>※ 더 자세한 확률 관련 정보는 게임 공식 사이트에서 [공지] - [확률 상세 안내]를 확인해 주시기 바랍니다.</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261221/b040ba264658c0916ff8a6d3f5d22e1d.png\" data-width=\"1650\" data-height=\"300\"><p><strong>▼//이벤트 시간</strong><br>2026/12/23 12:00(서버 시간) ~ 버전 업데이트 점검 전<br><br><strong>▼//이벤트 보상</strong><br>이벤트 기간에 임무 클리어하면 [오로베릴], [탈로시안 화폐] 이벤트 보상을 획득할 수 있습니다.<br><br><strong>▼//참여 조건</strong><br>메인 임무 「1장 - 프로세스 I - 기지 구출」 완료<br><br><strong>▼//이벤트 설명</strong><br>· 이벤트 페이지에서 컨베이어 벨트 위의 선물 상자를 분류하며 다양한 스테이지를 체험하고 풍성한 보상을 수령해 보세요.<br><br>※ Asia 서버 시간: UTC+8<br>※ Americas / Europe 서버 시간: UTC-5<br>※ 더 자세한 안내는 웹페이지에서 확인해 주시기 바랍니다.</p>",
             "linkType": 1
           }
         },
@@ -551,24 +551,6 @@
           }
         },
         {
-          "cid": "2188",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 3,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "유영 신청",
-          "header": "「유영 신청」 기간 한정 판매 설명",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/e8a88ffad478ffd5768c95e0c5d1eb53.png\" data-width=\"1650\" data-height=\"300\"><p>안녕하세요, 관리자님!<br>「유영 신청」 개방 기간 동안 6성 무기 [달콤한 거래(장병기)]의 획득 확률이 증가합니다!<br><br><strong>▼//「유영 신청」</strong><br>· 개방 시간: 「뜻밖의 만남, 버섯 동산 대모험」 버전 업데이트 후 개방되며, 「모루, 배낭, 그리고 벌꿀」기준으로 3회의 「특별 허가 헤드헌팅」 이후 종료<br>· 개방 조건: 메인 임무 「1장 - 프로세스 I - 기지 구출」 완료<br>· 「유영 신청」에서 확률 증가 6성 무기: [달콤한 거래(장병기)]<br>· 「유영 신청」에서 획득 가능 6성 무기 목록: 달콤한 거래(장병기)/부요(한손검)/용사(장병기)/J.E.T.(장병기)/폭발 유닛(아츠 유닛)/쐐기(권총)/과거의 일품(양손검)<br><br><strong>▼//「무기고 신청」 보상</strong><br>각 「무기고 신청」에서 누적 신청 횟수가 지정 횟수에 도달하면 「무기고 신청」에서 해당하는 [보충 무기고 상자] 혹은 [확률 증가 6성 무기]를 교대로 획득할 수 있습니다. 각 「무기고 신청」이 종료되면 신청 보상 횟수가 초기화되며, 이는 다른 「무기고 신청」에 계승되지 않습니다.<br><br><strong>▼//「무기고 신청」 설명</strong><br>· 「무기고 신청」에서 [무기고 징표]를 사용하여 무기를 신청할 수 있습니다.<br>· 1회 신청할 때마다 획득 가능한 전체 무기 목록 중 무작위로 무기 10개를 획득하며, 그중 5성 이상의 무기가 반드시 포함됩니다.<br><br><strong>▼//「무기고 거래소」 설명</strong><br>「무기고 거래소」에서 「무기고 징표」를 사용하여 무기를 구매할 수 있습니다. 일부 구매 가능한 무기는 비정기적으로 업데이트되며, 자세한 내용은 [구매 센터 - 무기고 거래소]에서 확인할 수 있습니다.<br><br>※ Asia 서버 시간: UTC+8<br>※ Americas / Europe 서버 시간: UTC-5<br>※ 더 자세한 설명 및 보상 규칙은 게임 내 [구매 센터 - 무기고 거래소]에서 확인해 주시기 바랍니다.<br>※ 더 자세한 확률 관련 정보는 게임 공식 사이트에서 [공지] - [확률 상세 안내]를 확인해 주시기 바랍니다.<br></p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "6417",
           "format": "list",
           "type": 0,
@@ -584,25 +566,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261216/1605aa87cba91e447fb3d22311d1c1f2.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "4691",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797418800,
-          "focus": 0,
-          "title": "탈로스 II 오락실 Vol.1",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/81149bb45ad76787436deead4d38fa62.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133117843189469355&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133117843189469355%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DRecreationRoom",
             "linkType": 1
           }
         },
@@ -702,24 +665,6 @@
           }
         },
         {
-          "cid": "7260",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1796097600,
-          "focus": 0,
-          "title": "그림자 이정표 시리즈 업데이트",
-          "header": "「그림자 이정표 - 무장한 폭군」 시리즈 업데이트 안내",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261201/4ce2bfb2f56194d9e8b771ec3eb7db72.jpg\" data-width=\"1650\" data-height=\"300\"><p>이번 「그림자 이정표」 도전 콘텐츠는 신규 시리즈 「무장한 폭군」이 업데이트되며, 「드러난 악행 · 트리아겔로스」, 「드러난 악행 · 네파리스」 총 2개의 스테이지로 구성됩니다. 각 스테이지는 여러 도전 난도로 나뉩니다. 「드러난 악행」은 「그림자 이정표」의 특수 시리즈로, 도전 중 더욱 강력한 우두머리와 맞서게 됩니다. 난도가 높아질수록 스테이지의 메커니즘도 달라집니다.</p><p></p><p><strong>▼//개방 시간</strong></p><p>· 「드러난 악행 · 트리아겔로스」: 2026/12/02 12:00(서버 시간)</p><p>· 「드러난 악행 · 네파리스」: 2026/12/09 04:00(서버 시간)</p><p>※ 시리즈 스테이지는 개방 후 상시 개방됩니다.</p><p></p><p><strong>▼//콘텐츠 보상</strong></p><p>「그림자 이정표 - 무장한 폭군」 개방 기간에 모든 스테이지의 모든 난도 도전을 완료하면 [존속의 흔적], [고급 육성 선택 상자 II] 등 보상을 획득할 수 있습니다.</p><p></p><p><strong>▼//개방 조건</strong></p><p>· 메인 임무 「1장 - 프로세스 II - 앞길 개척」 완료</p><p>· 권한 등급 ≥ 30레벨</p><p></p><p><strong>▼//콘텐츠 안내</strong></p><p>· 이번 「그림자 이정표」 도전 콘텐츠는 신규 시리즈 「무장한 폭군」이 업데이트되며, 「드러난 악행 · 트리아겔로스」, 「드러난 악행 · 네파리스」 총 2개의 스테이지로 구성됩니다. 각 스테이지는 순차적으로 개방됩니다.</p><p>· 각 스테이지 도전은 여러 난도로 나뉘며, 해당 스테이지의 특정 난도를 완료하면 이후 난도의 도전이 잠금 해제됩니다. 난도가 높아질수록 스테이지의 메커니즘도 달라집니다.</p><p>· 해당 스테이지의 높은 난도를 최초 완료하면, 그 스테이지에서 아직 최초 완료하지 않은 하위 난도도 완료한 것으로 처리되며 해당하는 최초 완료 보상도 함께 획득합니다.</p><p>· 「무장한 폭군」 시리즈의 난도 III 스테이지를 모두 완료하면, 해당 시리즈의 식각 훈장을 획득합니다. 같은 시리즈의 난도 VI 스테이지를 모두 완료하면, 해당 식각 훈장이 코팅됩니다.</p><p></p><p><strong>▼//「이정표의 계시 · 폭정」 기간 한정 도전 이벤트</strong></p><p>· 이벤트 시간: 2026/12/02 12:00 ~ 2026/12/23 04:00(서버 시간)</p><p>· 이벤트 콘텐츠 업데이트 시간: 2026/12/09 04:00(서버 시간)</p><p>· 이벤트 안내: 「그림자 이정표 - 무장한 폭군」 시리즈 개방 후, 「이정표의 계시 · 폭정」 기간 한정 이벤트가 개방됩니다. 이벤트 기간에 「그림자 이정표」에서 해당하는 도전을 완료하면 「이정표의 계시 · 폭정」 이벤트 보상을 수령할 수 있습니다.</p><p></p><p>※ Asia 서버 시간: UTC+8</p><p>※ Americas / Europe 서버 시간: UTC-5</p><p>※ 이벤트와 관련된 자세한 안내는 게임 내 [이벤트 센터]에서 확인해 주시기 바랍니다.</p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "2185",
           "format": "list",
           "type": 0,
@@ -753,24 +698,6 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261124/3da217f30cf885126e0a1cec4808c414.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">최근 무릉 시민들이 기묘한 환각에 시달리고 있습니다. 직접 조사에 나서기로 한 여러분 앞에는 어떤 신기한 일들이 펼쳐질까요...?</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//이벤트 시간</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">「뜻밖의 만남, 버섯 동산 대모험」 버전 기간</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//참여 조건</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">메인 임무 「2장 - 프로세스 VI - 같은 방향을 바라보며」 완료</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//이벤트 안내</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· 서브 임무 「내 소원은 벌꿀 와플」을 완료하면, [오로베릴], [초급 인지 매개체], [프로토콜 프리즘 세트], [무기 점검 세트] 등의 보상을 획득할 수 있습니다.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· 임무 참여 조건을 만족한 경우, 이벤트 페이지 종료 후에도 [임무]에서 계속해서 해당 서브 임무를 진행하고 보상을 획득할 수 있습니다.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※ Asia 서버 시간: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Americas / Europe 서버 시간: UTC-5</span></p>",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "1364",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "버섯! 균류! 진균!",
-          "header": "「버섯! 균류! 진균!」 기념 이벤트 안내",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261120/dc11ea5a85ce2c51479ca55af71b84c4.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//이벤트 시간</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">「뜻밖의 만남, 버섯 동산 대모험」버전 업데이트 후 ~ 2026/12/23 12:00(서버 시간)</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//이벤트 보상</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">이벤트 기간에 임무를 완료하면 [오로베릴], [존속의 흔적] 이벤트 보상을 획득할 수 있습니다.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//참여 조건</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">서브 임무 「알록달록 버섯 동산 · 기연」중, 「댐으로 이동하기」 완료</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ 메인 임무 「2장 - 프로세스 VI - 같은 방향을 바라보며」 완료 후, 해당하는 서브 임무 「알록달록 버섯 동산 · 기연」 개방 가능.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼//이벤트 안내</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">이벤트 기간 동안, 무릉 지역의 「옛 댐」 구역으로 이동하여 프로토콜 전송 지점 잠금 해제, 프로토콜 보물 상자 개방 등 임무를 완료하면 풍성한 보상을 획득할 수 있습니다.</span></p><p></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※Asia 서버 시간: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Americas / Europe 서버 시간: UTC-5</span></p><p><span style=\"color: rgb(0, 0, 0);\">※이벤트와 관련된 자세한 안내는 게임 내 [이벤트 센터]에서 확인해 주시기 바랍니다.</span></p>",
             "linkType": 1
           }
         },

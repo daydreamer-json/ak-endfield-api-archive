@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "de-de",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:de-de",
-      "version": "5846ab8dd4da120ba38b40c7d2d348e4",
+      "version": "1e2f1cfd626edd038ad5ac83a792fa37",
       "onlineList": [
         {
           "cid": "9841",
@@ -69,6 +69,12 @@
           "needPopup": false
         },
         {
+          "cid": "3024",
+          "version": 1797917235,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "3025",
           "version": 1797319767,
           "needRedDot": true,
@@ -87,8 +93,8 @@
           "needPopup": false
         },
         {
-          "cid": "7263",
-          "version": 1795509983,
+          "cid": "0775",
+          "version": 1797842468,
           "needRedDot": true,
           "needPopup": false
         },
@@ -117,20 +123,8 @@
           "needPopup": false
         },
         {
-          "cid": "2188",
-          "version": 1795500657,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "6417",
           "version": 1797410671,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "4691",
-          "version": 1797415629,
           "needRedDot": true,
           "needPopup": false
         },
@@ -165,12 +159,6 @@
           "needPopup": false
         },
         {
-          "cid": "7260",
-          "version": 1796092693,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "2185",
           "version": 1795772416,
           "needRedDot": true,
@@ -179,12 +167,6 @@
         {
           "cid": "5505",
           "version": 1795502336,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "1364",
-          "version": 1795517752,
           "needRedDot": true,
           "needPopup": false
         },
@@ -232,7 +214,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1797609540,
+      "updatedAt": 1797998400,
       "list": [
         {
           "cid": "9841",
@@ -382,6 +364,24 @@
           }
         },
         {
+          "cid": "3024",
+          "format": "list",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 2,
+          "displayType": "rich_text",
+          "startAt": 1797994800,
+          "focus": 0,
+          "title": "Umfrage zur Erfahrung mit der Version",
+          "header": "Umfrage zur Erfahrung mit der Version",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261222/f372a99cc5f75b1e67734128779d0be7.jpg\" data-width=\"1650\" data-height=\"300\"><p>Geschätzter Endministrator, <br>um deine Eindrücke und dein Feedback zu Arknights: Endfield einzuholen, möchten wir dich zur Teilnahme an einer Umfrage einladen. Bitte schließe die Umfrage deinem Spielerlebnis entsprechend ab und teile deine Gedanken zum Spiel mit uns. Nach dem Abschluss der Umfrage senden wir dir [Oro-Beryll]×300 als Abschlussbelohnung per Nachricht im Spiel. <br><br><strong>▼//Teilnahmeberechtigung für die Umfrage: </strong><br>Schalte die [Mail]-Funktion frei. <br><br><strong>▼//Zeitpunkt der Umfrage-Zustellung: </strong><br>24. Dezember 2026 um 12:00 Uhr (UTC+8)<br><br><strong>▼//So gelangst du zur Umfrage </strong><br>Sobald die Zustellung erfolgt ist, findest du die Umfrage zur Erfahrung mit der Version [Willkommen in der Welt der Pilze] in deiner [Mail]. Klicke auf [Zur Umfrage], um sie auszufüllen und Feedback zu geben. <br>※ Nach dem Absenden der Umfrage kannst du sie nicht nachträglich bearbeiten. Bitte fülle sie sorgfältig aus. <br><br>Damit dein Feedback auch auf dem neuesten Stand ist, verfällt die Umfrage-Mail nach bestimmter Zeit. Die Umfrage dauert ungefähr 3–5 Minuten. Danke für deine Zeit und Geduld. <br><br>Deine Vorschläge helfen uns dabei, das Spiel weiter zu verbessern. Dein Feedback spielt eine wichtige Rolle, um Arknights: Endfield zu einem besseren Erlebnis für alle Endministratoren zu machen. <br><br>Danke noch mal für dein anhaltendes Interesse und deine Unterstützung von Arknights: Endfield, Endministrator!<br></p>",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "3025",
           "format": "list",
           "type": 0,
@@ -436,20 +436,20 @@
           }
         },
         {
-          "cid": "7263",
+          "cid": "0775",
           "format": "list",
           "type": 0,
           "tab": "events",
           "orderType": 1,
-          "orderWeight": 2,
+          "orderWeight": 3,
           "displayType": "rich_text",
-          "startAt": 1795561200,
+          "startAt": 1797912000,
           "focus": 0,
-          "title": "Amboss, Rucksack und \\n’nen Topf voll Honig",
-          "header": "Amboss, Rucksack und ’nen Topf voll Honig",
+          "title": "Endmin! Lass uns die Geschenke sortieren!",
+          "header": "Endmin! Lass uns die Geschenke sortieren!",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/4d312f4fadd1f5d888784ebb2a96dde8.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Geschätzter Endministrator:&nbsp;<br>Während [Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert ist die 6★-Operatorin [Kay] auf Rate-UP!&nbsp;<br>Das zeitlich begrenzte Anmeldung-Event [Wandernde Wildpfote] erscheint zur gleichen Zeit. Melde dich an mehreren Tagen an, um Belohnungen wie [„Wandernde Wildpfote“-RK-Genehmigung]×5 zu erhalten. Zusätzlich bietet der [AIK-Quotenaustausch] einen vergünstigten Tausch für [„Wandernde Wildpfote“-RK-Genehmigung]. Das Operator-Test-Event [Kampfübungen] ist während dieses Zeitraums ebenfalls verfügbar.<br><br>▼//<strong>&nbsp;[Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert&nbsp;</strong><br>· Verfügbarkeit: Nach dem [Willkommen in der Welt der Pilze]-Versions-Update – 23. Dezember 2026 um 11:59 Uhr (Serverzeit)&nbsp;<br>· Teilnahmekriterien: Abschluss der Hauptmission [Kapitel I, Prozess I: Die Belagerung durchbrechen]&nbsp;<br>· [Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert bietet die Rate-UP-6★-Operatorin [Kay].&nbsp;<br>· Folgende 6★-Operatoren können in [Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert erscheinen (unter anderem): Kay / Silberfluss / Si / Ember / Lifeng / Ardelia / Last Rite / Pogranichnik.&nbsp;<br>· In [Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert kannst du [„Wandernde Wildpfote“-RK-Genehmigung], [RK-Genehmigung: Priorisiert] oder [Oro-Berylle] verwenden, um eine Rekrutierung durchzuführen.&nbsp;<br>※ Der Rate-UP-6★-Operator in einem [Rekrutierung: Priorisiert]-Banner wird nach 3 [Rekrutierung: Priorisiert]-Bannern von der Liste der Operatoren entfernt, die in [Rekrutierung: Priorisiert] auftauchen können. Dieser Rate-UP-6★-Operator wird auch nicht zu [Rekrutierung: Standard] hinzugefügt.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">▼//<strong>&nbsp;Belohnungen für [Rekrutierung: Priorisiert]&nbsp;</strong><br>Führe in [Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert eine bestimmte Anzahl an Rekrutierungsversuchen durch, um entsprechende Belohnungen zu erhalten.<br>■<strong>&nbsp;Bonusrekrutierung&nbsp;</strong><br>· Nach dem Durchführen von 30 Rekrutierungsversuchen erhältst du 10 zusätzliche Bonusrekrutierungsversuche (die als 1 kostenloser 10×-Rekrutierungsversuch zählen). Dies gilt nur während des [Rekrutierung: Priorisiert]-Banners und wird nicht auf andere Rekrutierungsbanner übertragen.&nbsp;<br>· Die Wahrscheinlichkeit, Operatoren durch Bonusrekrutierung zu erhalten, ist identisch mit der allgemeinen Droprate dieses [Rekrutierung: Priorisiert]-Banners. Der kostenlose 10×-Rekrutierungsversuch der Bonusrekrutierung garantiert einen 5★-Operator oder besser.&nbsp;<br>· Dieser kostenlose 10×-Rekrutierungsversuch, der durch Bonusrekrutierung erhalten wird, wird nicht für die Garantie für dieses oder andere [Rekrutierung: Priorisiert]-Banner gewertet. Er wird ebenfalls nicht für die Rekrutierungsversuche gewertet, die insgesamt für [Rekrutierung: Priorisiert]-Belohnungen erforderlich sind.&nbsp;<br>■<strong>&nbsp;Rekrutierungs-Dossier&nbsp;</strong><br>· Nachdem du 60 Rekrutierungsversuche durchgeführt hast, erhältst du ein [Rekrutierungs-Dossier]×1.&nbsp;<br>· Sobald die Voraussetzungen erfüllt sind, wird das [Rekrutierungs-Dossier] automatisch deinen Wertgegenständen hinzugefügt. Mit Beginn des nächsten [Rekrutierung: Priorisiert]-Banners wird dieses [Rekrutierungs-Dossier] automatisch in eine Spezial-RK-Genehmigung×10 des angegebenen [Rekrutierung: Priorisiert]-Banners umgewandelt. Allerdings läuft die RK-Genehmigung ebenfalls ab, wenn dieses Banner endet.&nbsp;<br>■<strong>&nbsp;Token-Tribut&nbsp;</strong><br>· Bei jedem [Rekrutierung: Priorisiert]-Banner gewähren je 240 Rekrutierungsversuche ein zusätzliches [Token des Rate-UP-6★-Operators im besagten Banner]×1.<br><br>▼//<strong>&nbsp;Details zu Waffentickets&nbsp;</strong><br>Jeder Rekrutierungsversuch von Operatoren gewährt außerdem [Waffentickets].&nbsp;<br>· Der Erhalt eines 6★-Operators gewährt [Waffenticket]×2.000.&nbsp;<br>· Der Erhalt eines 5★-Operators gewährt [Waffenticket]×200.&nbsp;<br>· Der Erhalt eines 4★-Operators gewährt [Waffenticket]×20.&nbsp;<br>※ [Waffentickets] können in [Ankaufszentrum – Arsenal-Tauschbörse] ausgegeben werden.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">Während [Amboss, Rucksack und ’nen Topf voll Honig] Rekrutierung: Priorisiert sind auch die folgenden Inhalte verfügbar:&nbsp;<br>▼//<strong>&nbsp;[Wandernde Wildpfote] Zeitlich begrenztes Anmeldung-Event&nbsp;</strong><br>Melde dich insgesamt an 7 Tagen an, um Belohnungen wie [„Wandernde Wildpfote“-RK-Genehmigung]×5 zu erhalten.&nbsp;<br><br>▼//<strong>&nbsp;[Kampfübungen] Operator-Test-Event&nbsp;</strong><br>[Kampfübungen] ist verfügbar, um 6★-Operatorin [Kay] zu testen. Schließe die angegebene Phase mit dem voreingestellten Team ab, das die Testoperatorin enthält, um [Oro-Beryll]×100, [Arsenal-Verteidigungskiste], [Mal der Beharrlichkeit] und andere Belohnungen zu erhalten. Die [Arsenal-Verteidigungskiste] enthält ein vollständig veredeltes Ausrüstungsset der Stufe 60, das gut zur aktuellen Testoperatorin passt.&nbsp;<br><br>▼//<strong>&nbsp;Besonderer Hinweis zu [AIK-Quotenaustausch]&nbsp;</strong><br>Der [Quotenaustausch] bietet zeitlich begrenzte Sonderangebote. Du kannst [AIK-Quoten] ausgeben, um Gegenstände wie [„Wandernde Wildpfote“-RK-Genehmigung]×5 zu erhalten.&nbsp;<br><br>※ Zeitzone des Asia-Servers: UTC+8&nbsp;<br>※ Zeitzone des Americas / Europe-Servers: UTC -5&nbsp;<br>※ Weitere Details zur Rekrutierung findest du im Spiel auf dem Bildschirm [Rekrutierung].&nbsp;<br>※ Weitere Eventdetails findest du im [Eventcenter] im Spiel.&nbsp;<br>※ Weitere Informationen zum [AIK-Quotenaustausch] findest du im [Ankaufszentrum] im Spiel.</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261221/0ed9881d22d3add90ef6cfb667a477d2.png\" data-width=\"1650\" data-height=\"300\"><p><strong>▼// Eventzeitraum</strong><br>23. Dezember 2026 um 12:00 Uhr (Serverzeit) – vor dem Versions-Update und der Wartung<br><br><strong>▼// Event-Belohnungen</strong><br>Schließe während des Events Missionen ab, um Belohnungen wie [Oro-Berylle] und [T-Kreditscheine] zu erhalten.<br><br><strong>▼// Teilnahmevoraussetzungen</strong><br>Abschluss der Hauptmission [Kapitel I, Prozess I: Die Belagerung durchbrechen]<br><br><strong>▼// Eventdetails</strong><br>· Besuche die Eventseite, um Geschenkboxen auf Transportbändern zu sortieren, spiele dich durch verschiedene Phasen und sichere dir tolle Belohnungen.<br><br>※ Zeitzone des Asia-Servers: UTC+8<br>※ Zeitzone des Americas / Europe-Servers: UTC-5<br>※ Weitere Details gibt es auf der Eventseite.</p>",
             "linkType": 1
           }
         },
@@ -526,24 +526,6 @@
           }
         },
         {
-          "cid": "2188",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 3,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "„Entspannte Wanderin“-Ausgabe",
-          "header": "[„Entspannte Wanderin“-Ausgabe] KZO-Details",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/7e781e6f3aae77c590bff96794ed677c.png\" data-width=\"1650\" data-height=\"300\"><p>Geschätzter Endministrator, <br>Während die [„Entspannte Wanderin“-Ausgabe] verfügbar ist, ist die Chance auf Erhalt der 6★-Waffe [Süßer Deal (Stangenwaffe)] erhöht! <br><br><strong>▼// [„Entspannte Wanderin“-Ausgabe] </strong><br>· Verfügbarkeit: Öffnet nach dem Versionsupdate [Willkommen in der Welt der Pilze]; endet nach 3 [Rekrutierung: Priorisiert]-Bannern (beginnend mit [Amboss, Rucksack und ’nen Topf voll Honig]) <br>· Teilnahmekriterien: Abschluss der Hauptmission [Kapitel I, Prozess I: Die Belagerung durchbrechen] <br>· In der [„Entspannte Wanderin“-Ausgabe] ist die Rate-UP 6★-Waffe [Süßer Deal (Stangenwaffe)] verfügbar. <br>· Zu den 6★-Waffen, die in der [„Entspannte Wanderin“-Ausgabe] erscheinen können, gehören: Süßer Deal (Stangenwaffe) / Schneller Aufstieg (Schwert) / Tapferkeit (Stangenwaffe) / JET (Stangenwaffe) / Zünder (Tech-Einheit) / Keil (Handfeuerwaffe) / Ehemalige Eleganz (Großschwert). <br><br><strong>▼// [Waffenausgabe]-Belohnungen </strong><br>In jeder [Waffenausgabe] erhältst du für eine bestimmte Anzahl von Ausgaben abwechselnd die spezifische [Waffenangebotskiste] (Waffen-AK) oder [6★-Waffe mit erhöhter Wahrscheinlichkeit] des Banners. Die Gesamtanzahl der Ausgaben für diese Waffenausgabe-Belohnungen wird nach Ende des Banners zurückgesetzt und nicht auf andere [Waffenausgabe]-Banner übertragen. <br><br><strong>▼// [Waffenausgabe]-Details </strong><br>· In [Waffenausgabe] kannst du [Waffentickets] ausgeben, um eine Ausgabe zu beantragen. <br>· Bei jeder Ausgabe erhältst du 10 zufällige Waffen aus der Liste der verfügbaren Waffen, darunter mindestens eine 5★-Waffe oder besser. <br><br><strong>▼// [Arsenal-Tauschbörse]-Details</strong> <br>In der [Arsenal-Tauschbörse] kann das [Waffenticket] auch zum direkten Kauf von Waffen verwendet werden. Einige käufliche Waffen können von Zeit zu Zeit aktualisiert werden. Informiere dich auf dem Bildschirm [Ankaufszentrum – Arsenal-Tauschbörse] über die tatsächlich verfügbaren Waffen. <br><br>※ Zeitzone des Asia-Servers: UTC+8 <br>※ Zeitzone des Americas / Europe-Servers: UTC-5 <br>※ Weiterführende Informationen und Regeln der Belohnungsvergabe sind im Spiel unter [Ankaufszentrum – Arsenal-Tauschbörse] verfügbar.<br></p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "6417",
           "format": "list",
           "type": 0,
@@ -559,25 +541,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261216/1b5eddd2a763edf063f35cbfca06ef6d.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "4691",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797418800,
-          "focus": 0,
-          "title": "Talos-II-Freizeitraum Vol. 1",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/b5f3c3cd64d937d1978e42921e552b95.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133117843189469355&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133117843189469355%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DRecreationRoom",
             "linkType": 1
           }
         },
@@ -677,24 +640,6 @@
           }
         },
         {
-          "cid": "7260",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1796097600,
-          "focus": 0,
-          "title": "Schattenmonument\\nAktualisierung der Reihe",
-          "header": "Schattenmonument Aktualisierung der Reihe",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261201/b4ab66f8f9ad2ba56dd86a6299cec331.jpg\" data-width=\"1650\" data-height=\"300\"><p>Mit diesem Update für den [Schattenmonument]-Herausforderungsmodus wird die neue Reihe [Der zur Waffe gewordene Despot] eingeführt, die 2 Phasen umfasst: [Die Verruchten: Triaggelos] und [Die Verruchten: Nefarith], und jede Phase ist in mehrere Schwierigkeitsgrade unterteilt. [Die Verruchten] stellt eine spezielle Reihe von [Schattenmonument] dar. In der Herausforderung stellst du dich besonders mächtigen Bossen, und die Phasen-Mechaniken verändern sich, je höher der Schwierigkeitsgrad ist.</p><p></p><p><strong>▼// Verfügbarkeit</strong></p><p>· [Die Verruchten: Triaggelos]: 2. Dezember 2026, 12:00 Uhr (Serverzeit)</p><p>· [Die Verruchten: Nefarith]: 9. Dezember 2026, 04:00 Uhr (Serverzeit)</p><p>※ Nach der Öffnung bleiben die Phasen der Reihe dauerhaft verfügbar.</p><p></p><p><strong>▼// Event-Belohnungen</strong></p><p>Schließe während [Schattenmonument – Der zur Waffe gewordene Despot] die Herausforderungen aller Schwierigkeitsgrade aller Phasen ab, um Belohnungen zu erhalten, darunter: [Mal der Beharrlichkeit] und die [Erweiterter-Fortschritt-Auswahlkiste II].</p><p></p><p><strong>▼// Teilnahmekriterien</strong></p><p>· Schließe die Hauptmission [Kapitel I, Prozess II: Den Weg freimachen] ab</p><p>· Autoritätslevel ≥ 30</p><p></p><p><strong>▼// Gameplay-Details</strong></p><p>· Im [Schattenmonument]-Herausforderungsmodus wird die neue Reihe [Der zur Waffe gewordene Despot] mit 2 Phasen eingeführt: [Die Verruchten: Triaggelos] und [Die Verruchten: Nefarith], die nacheinander freigeschaltet werden.</p><p>· Jede Phasen-Herausforderung ist in mehrere Schwierigkeitsgrade unterteilt. Schließe einen bestimmten Schwierigkeitsgrad der entsprechenden Phase ab, um die folgenden freizuschalten. Die Phasen-Mechaniken verändern sich mit steigendem Schwierigkeitsgrad.</p><p>· Beim erstmaligen Abschluss eines höheren Schwierigkeitsgrads der entsprechenden Phase gilt dies als Abschluss der noch nicht erstmalig abgeschlossenen niedrigeren Schwierigkeitsgrade dieser Phase, und du erhältst die entsprechenden Erstabschluss-Belohnungen.</p><p>· Schließe alle Phasen der Reihe [Der zur Waffe gewordene Despot] auf Schwierigkeit III ab, um eine gravierte Medaille der Reihe zu erhalten. Schließe alle Phasen dieser Reihe auf Schwierigkeit VI ab, um die gravierte Medaille umzugestalten.</p><p></p><p><strong>▼// [Monumentale Enthüllung: Tyrannei] Zeitlich begrenztes Herausforderungsevent</strong></p><p>· Eventzeitraum: 2. Dezember 2026, 12:00 Uhr – 23. Dezember 2026, 04:00 Uhr (Serverzeit)</p><p>· Updatezeitpunkt: 9. Dezember 2026, 04:00 Uhr (Serverzeit)</p><p>· Eventdetails: Nach der Veröffentlichung der Reihe [Schattenmonument – Der zur Waffe gewordene Despot] beginnt das zeitlich begrenzte Event [Monumentale Enthüllung: Tyrannei]. Während des Events kannst du verschiedene [Schattenmonument]-Herausforderungen abschließen, um [Monumentale Enthüllung: Tyrannei]-Belohnungen zu erhalten.</p><p></p><p>※ Zeitzone des Asia-Servers: UTC+8</p><p>※ Zeitzone des Americas / Europe-Servers: UTC-5</p><p>※ Weitere Eventdetails findest du im [Eventcenter] im Spiel.</p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "2185",
           "format": "list",
           "type": 0,
@@ -728,24 +673,6 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261124/3d4a83e03e1787d0d9b8f563a7c07b78.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">In jüngster Zeit beklagen sich die Bürger von Wuling über rätselhafte und unerklärliche Halluzinationen. Du beschließt, der Sache nachzugehen. Vielleicht erwartet dich eine wundersame Begegnung …</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Eventzeitraum</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Während der gesamten Version [Willkommen in der Welt der Pilze]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Teilnahmevoraussetzungen</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Schließe die Hauptmission [Kapitel II, Prozess VI: Verwandte Seelen, die eine Vision teilen] ab.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Eventdetails</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Schließe die Nebenmission [Ich träume von Honigwaffeln] ab, um [Oro-Berylle], [Grundlegender kognitiver Datenträger], [Protoeder], [Waffen-INSP-Set] und weitere Belohnungen zu erhalten.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Auch nach Entfernung der Eventseite kannst du diese Nebenmission weiterhin über [Mission] spielen und die Belohnungen erhalten, sofern du die Teilnahmevoraussetzungen erfüllst.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※ „Asia“-Server-Zeitzone: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ „Americas / Europe“-Server-Zeitzone: UTC-5</span></p>",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "1364",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "Kappen! Schwammerl! PILZE!",
-          "header": "[Kappen! Schwammerl! PILZE!] Details zum Anleitung-Event",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261120/95103d6aa466ba67df88df25817fe1d8.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Eventzeitraum</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Nach dem [Willkommen in der Welt der Pilze]-Versions-Update – 23. Dezember 2026 um 12:00 Uhr (Serverzeit)</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Event-Belohnungen</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Schließe während des Events Missionen ab, um Belohnungen zu erhalten, darunter: [Oro-Berylle] und [Mal der Beharrlichkeit].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Teilnahmevoraussetzungen</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Schließe in der Nebenmission [Rettungswaffeln: Begegnung] das Ziel [Gehe zum Damm] ab.</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Schließe die Hauptmission [Kapitel II, Prozess VI: Verwandte Seelen, die eine Vision teilen] ab, um die angegebene Nebenmission [Rettungswaffeln: Begegnung] freizuschalten.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Eventdetails</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Besuche während des Events das Gebiet [Alter Damm] in der Region Wuling und schließe verschiedene Eventmissionen wie beispielsweise die Freischaltung von TP-Punkten oder das Öffnen von Protokollkisten ab, um tolle Belohnungen zu erhalten.</span></p><p></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※Zeitzone des Asia-Servers: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Zeitzone des Americas / Europe-Servers: UTC-5</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Weitere Eventdetails findest du im [Eventcenter] im Spiel.</span></p>",
             "linkType": 1
           }
         },

@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "fr-fr",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:fr-fr",
-      "version": "5846ab8dd4da120ba38b40c7d2d348e4",
+      "version": "1e2f1cfd626edd038ad5ac83a792fa37",
       "onlineList": [
         {
           "cid": "9841",
@@ -69,6 +69,12 @@
           "needPopup": false
         },
         {
+          "cid": "3024",
+          "version": 1797917235,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "3025",
           "version": 1797319767,
           "needRedDot": true,
@@ -87,8 +93,8 @@
           "needPopup": false
         },
         {
-          "cid": "7263",
-          "version": 1795509983,
+          "cid": "0775",
+          "version": 1797842468,
           "needRedDot": true,
           "needPopup": false
         },
@@ -117,20 +123,8 @@
           "needPopup": false
         },
         {
-          "cid": "2188",
-          "version": 1795500657,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "6417",
           "version": 1797410671,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "4691",
-          "version": 1797415629,
           "needRedDot": true,
           "needPopup": false
         },
@@ -165,12 +159,6 @@
           "needPopup": false
         },
         {
-          "cid": "7260",
-          "version": 1796092693,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "2185",
           "version": 1795772416,
           "needRedDot": true,
@@ -179,12 +167,6 @@
         {
           "cid": "5505",
           "version": 1795502336,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "1364",
-          "version": 1795517752,
           "needRedDot": true,
           "needPopup": false
         },
@@ -232,7 +214,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1797609540,
+      "updatedAt": 1797998400,
       "list": [
         {
           "cid": "9841",
@@ -382,6 +364,24 @@
           }
         },
         {
+          "cid": "3024",
+          "format": "list",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 2,
+          "displayType": "rich_text",
+          "startAt": 1797994800,
+          "focus": 0,
+          "title": "Sondage sur l'expérience de version",
+          "header": "Sondage sur l'expérience de version",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261222/64fa5f4fffe919a912e686f7e49e2ab2.jpg\" data-width=\"1650\" data-height=\"300\"><p>Cher Endministrator, <br>Pour en savoir plus sur vos ressentis et commentaires sur Arknights: Endfield, nous aimerions vous envoyer un sondage. Nous vous invitons à y répondre en fonction de votre expérience dans le jeu et à nous transmettre tous vos précieux commentaires. Lorsque vous aurez envoyé le sondage, nous vous offrirons 300 [orobéryls] en guise de récompense d'achèvement via la messagerie dans le jeu. <br><br><strong>▼// Conditions d'éligibilité au sondage </strong><br>Avoir débloqué la fonctionnalité [Courrier] <br><br><strong>▼// Heure d'envoi du sondage</strong> <br>24 décembre 2026 à midi (UTC+8)<br><br><strong>▼// Comment accéder au sondage </strong><br>Une fois disponible, vous trouverez le sondage sur l'expérience de version [Rendez-vous dans le monde des champis] dans votre [Courrier]. Cliquez sur [Accéder au sondage] pour le remplir et nous transmettre vos précieux commentaires. <br>※ Une fois le sondage envoyé, les réponses ne peuvent plus être modifiées. Veillez à tout vérifier soigneusement avant d'envoyer. <br><br>Pour veiller à ce que vos commentaires portent bien sur votre expérience de jeu la plus récente, ce message de sondage expirera au bout d'un certain temps. Remplir ce sondage prend environ 3 à 5 minutes. Merci pour votre attention et votre patience. <br><br>Chacune de vos suggestions nous aidera à améliorer le jeu. Vos commentaires joueront un rôle important dans l'élaboration de la suite de l'expérience Arknights: Endfield pour tous les Endministrators. <br><br>Merci encore pour votre intérêt et votre soutien permanent à Arknights: Endfield, Endministrator !<br></p>",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "3025",
           "format": "list",
           "type": 0,
@@ -436,20 +436,20 @@
           }
         },
         {
-          "cid": "7263",
+          "cid": "0775",
           "format": "list",
           "type": 0,
           "tab": "events",
           "orderType": 1,
-          "orderWeight": 2,
+          "orderWeight": 3,
           "displayType": "rich_text",
-          "startAt": 1795561200,
+          "startAt": 1797912000,
           "focus": 0,
-          "title": "Enclume, sac à dos,\\nplus un pot de miel",
-          "header": "Enclume, sac à dos, plus un pot de miel",
+          "title": "Endmin ! Trions les cadeaux !",
+          "header": "Endmin ! Trions les cadeaux !",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/d7625f4b7478592f28685fce9853f306.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Endministrator,&nbsp;<br>Pendant le recrutement certifié [Enclume, sac à dos, plus un pot de miel], l'opératrice 6★ [Kay] est à taux SUP !&nbsp;<br>L'événement de connexion à durée limitée [Sylvepatte errante] s'ouvrira simultanément. Connectez-vous pendant plusieurs jours pour gagner des récompenses telles que 5 [permis REC Sylvepatte errante]. Vous pouvez également échanger des [permis REC Sylvepatte errante] à prix réduit dans l'[échange de quota du GIA]. L'événement de test d'opérateurs [Exercices de combat] sera également disponible pendant cette période.<br><br>▼//<strong>&nbsp;Détails sur le recrutement certifié [Enclume, sac à dos, plus un pot de miel]&nbsp;</strong><br>· Disponibilité : ouvre au moment de la mise à jour de version [Rendez-vous dans le monde des champis], jusqu'au 23 décembre 2026 à 11 h 59 (heure du serveur)&nbsp;<br>· Critères de participation : terminer la mission principale [Chapitre I - Processus I : Rompre le siège]&nbsp;<br>· Le recrutement certifié [Enclume, sac à dos, plus un pot de miel] propose l'opératrice 6★ [Kay] à taux SUP.&nbsp;<br>· Parmi les opérateurs 6★ qui peuvent apparaître dans le recrutement certifié [Enclume, sac à dos, plus un pot de miel], vous retrouverez notamment : Kay / Flux d'argent / Si / Ember / Lifeng / Ardelia / Last Rite / Pogranichnik.&nbsp;<br>· Dans le recrutement certifié [Enclume, sac à dos, plus un pot de miel], vous pouvez utiliser les [permis REC Sylvepatte errante], les [permis REC certifié] ou des [orobéryls] pour lancer des recrutements.&nbsp;<br>※ Au bout de 3 bannières de [recrutement certifié], l'opérateur 6★ à taux SUP proposé dans la bannière de [recrutement certifié] sera supprimé de la liste des opérateurs pouvant apparaître dans le [recrutement certifié]. Cet opérateur 6★ à taux SUP ne sera pas non plus ajouté au [recrutement de base].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">▼//<strong>&nbsp;Récompenses de [recrutement certifié]&nbsp;</strong><br>Dans le recrutement certifié [Enclume, sac à dos, plus un pot de miel], lancez un certain nombre de tentatives de recrutement pour gagner les récompenses correspondantes.<br>■<strong>&nbsp;Recrutement d'urgence&nbsp;</strong><br>· Après 30 tentatives de recrutement, vous recevrez 10 tentatives de recrutement d'urgence bonus (qui comptent comme 1 tentative gratuite de recrutement ×10). Elles seront uniquement valables pendant cette bannière de [recrutement certifié] et ne se répercuteront pas sur les autres bannières de recrutement.&nbsp;<br>· Les taux d'obtention d'opérateurs dans le recrutement d'urgence sont les mêmes que les taux de base de cette bannière de [recrutement certifié], et la tentative gratuite de recrutement ×10 offerte par le recrutement d'urgence garantit un opérateur 5★ ou plus.&nbsp;<br>· Cette tentative gratuite de recrutement ×10 offerte par le recrutement d'urgence ne compte pas dans la garantie pour cette bannière ou les autres bannières de [recrutement certifié]. Elle ne sera pas non plus ajoutée aux tentatives de recrutement requises pour les récompenses de [recrutement certifié].&nbsp;<br>■<strong>&nbsp;Dossier de recrutement&nbsp;</strong><br>· Après avoir lancé 60 tentatives de recrutement, vous recevrez 1 [dossier de recrutement] bonus.&nbsp;<br>· Lorsque les critères sont remplis, le [dossier de recrutement] est automatiquement envoyé dans votre coffre d'objets de valeur. Au lancement de la bannière de [recrutement certifié] suivante, ce [dossier de recrutement] sera automatiquement converti en permis REC spécial ×10 pour la bannière de [recrutement certifié] spécifique. Cependant, les permis REC expireront en même temps que la bannière en question.&nbsp;<br>■<strong>&nbsp;Jeton symbolique&nbsp;</strong><br>· Dans chaque bannière de [recrutement certifié], toutes les 240 tentatives de recrutement, vous obtiendrez en bonus 1 [jeton de l'opérateur 6★ à taux SUP proposé dans la bannière en question].<br><br>▼//<strong>&nbsp;Détails sur les tickets de l'arsenal&nbsp;</strong><br>Chaque tentative de recrutement d'opérateurs fait également gagner des [tickets de l'arsenal].&nbsp;<br>· Obtenir un opérateur 6★ fait gagner 2 000 [tickets de l'arsenal].&nbsp;<br>· Obtenir un opérateur 5★ fait gagner 200 [tickets de l'arsenal].&nbsp;<br>· Obtenir un opérateur 4★ fait gagner 20 [tickets de l'arsenal].&nbsp;<br>※ Vous pouvez dépenser les [tickets de l'arsenal] au [Centre d'acquisition : boutique de l'arsenal].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">Pendant le recrutement certifié [Enclume, sac à dos, plus un pot de miel], le contenu suivant sera également disponible :&nbsp;<br>▼//<strong>&nbsp;Événement de connexion à durée limitée [Sylvepatte errante]&nbsp;</strong><br>Connectez-vous pendant 7 jours pour gagner des récompenses telles que 5 [permis REC Sylvepatte errante].<br><br>▼//<strong>&nbsp;Événement de test d'opérateurs [Exercices de combat]&nbsp;</strong><br>Les [exercices de combat] seront disponibles pour tester l'opératrice 6★ [Kay]. Terminez le niveau spécifique avec l'équipe prédéfinie incluant l'opératrice d'essai pour obtenir 100 [orobéryls], une [caisse de défense de l'arsenal], une [Marque de persévérance] et d'autres récompenses. La [caisse de défense de l'arsenal] contient un ensemble d'équipement de niveau 60 renforcé au maximum adapté à l'opératrice d'essai.<br><br>▼//<strong>&nbsp;Remarque spéciale concernant l'[échange de quota du GIA]&nbsp;</strong><br>L'[échange de quota] proposera des offres spéciales à durée limitée. Vous pouvez dépenser des [quotas du GIA] pour acheter des objets tels que 5 [permis REC Sylvepatte errante].<br><br>※ Fuseau horaire du serveur Asia : UTC+8&nbsp;<br>※ Fuseau horaire du serveur Americas / Europe : UTC-5&nbsp;<br>※ Pour plus de détails à propos du recrutement, consultez l'écran de [Recrutement] en jeu.&nbsp;<br>※ Pour plus de détails à propos de l'événement, consultez le [Centre d'événement] en jeu.&nbsp;<br>※ Pour en savoir plus sur l'[échange de quota du GIA], consultez le [Centre d'acquisition] en jeu.</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261221/7b04939218db022837726ae07b8c1c72.png\" data-width=\"1650\" data-height=\"300\"><p><strong>▼// Dates de l'événement</strong><br>À partir du 23 décembre 2026 à 12 h (heure du serveur), jusqu'à la prochaine mise à jour de version et maintenance<br><br><strong>▼// Récompenses de l'événement</strong><br>Terminez des missions pendant l'événement pour obtenir des récompenses incluant des [orobéryls] et des [crédits T].<br><br><strong>▼// Conditions de participation</strong><br>Avoir terminé la mission principale [Chapitre I - Processus I : Rompre le siège]<br><br><strong>▼// Détails de l'événement</strong><br>· Rendez-vous sur la page de l'événement pour trier les boîtes-cadeaux sur les convoyeurs à bande, jouer à différents niveaux et récupérer de belles récompenses.<br><br>※ Fuseau horaire du serveur Asia : UTC+8<br>※ Fuseau horaire du serveur Americas / Europe : UTC-5<br>※ Veuillez consulter la page pour plus de détails.</p>",
             "linkType": 1
           }
         },
@@ -526,24 +526,6 @@
           }
         },
         {
-          "cid": "2188",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 3,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "Tirage de nomade désinvolte",
-          "header": "Tirage de nomade désinvolte",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/eda3ceed2bc554b54201ead00354a0a4.png\" data-width=\"1650\" data-height=\"300\"><p>Endministrator,<br>Tant que le [tirage de nomade désinvolte] est disponible, les chances d'obtenir l'arme 6★ [Offre alléchante (arme d'hast)] sont augmentées !<br><br><strong>▼// [Tirage de nomade désinvolte]</strong><br>· Disponibilité : commence après la mise à jour de la version [Rendez-vous dans le monde des champis] ; se termine après 3 bannières de [recrutement certifié] (à partir de [Enclume, sac à dos, plus un pot de miel])<br>· Critères de participation : terminer la mission principale [Chapitre I - Processus I : Rompre le siège]<br>· Le [tirage de nomade désinvolte] propose l'arme 6 ★ [Offre alléchante (arme d'hast)] à taux SUP.<br>· Les armes 6★ susceptibles d'apparaître dans le [tirage de nomade désinvolte] sont : Offre alléchante (arme d'hast) / Ascension rapide (épée) / Vaillance (arme d'hast) / JET (arme d'hast) / Unité de détonation (unité des Arts) / Pivot (canon portatif) / Raffinement ancien (espadon).<br><br><strong>▼// Récompenses de [tirage de l'arsenal]</strong><br>Dans chaque [Tirage de l'arsenal], effectuer un certain nombre de tirages offre alternativement un [coffre d'offrande d'armes] (CO d'armes) ou une [arme 6★ à taux SUP] spécifique à cette bannière. Le nombre total de tirages pour obtenir ces récompenses de tirage de l'arsenal sera réinitialisé à l'issue de la bannière et ne sera pas reporté sur d'autres bannières de [tirage de l'arsenal].<br><br><strong>▼// Détails sur le [tirage de l'arsenal]</strong><br>· Dans le [tirage de l'arsenal], vous pouvez utiliser des [tickets de l'arsenal] pour effectuer un tirage.<br>· Chaque tirage offre 10 armes aléatoires issues de la liste des armes disponibles, incluant au moins une arme 5★ ou plus.<br><br><strong>▼// Détails sur la [boutique de l'arsenal]</strong><br>Dans la [boutique de l'arsenal], vous pouvez également utiliser le [ticket de l'arsenal] pour acheter directement des armes. Certaines armes achetables peuvent être mises à jour de temps à autre. Consultez les informations affichées sur l'écran du [Centre d'acquisition : boutique de l'arsenal] pour connaître les disponibilités actuelles.<br><br>※ Fuseau horaire du serveur Asia : UTC+8<br>※ Fuseau horaire du serveur Americas / Europe : UTC-5<br>※ Pour plus de détails et de règles concernant les récompenses, visitez le [Centre d'acquisition : boutique de l'arsenal] dans le jeu.<br></p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "6417",
           "format": "list",
           "type": 0,
@@ -559,25 +541,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261216/9a7502acf712af5e9f79eac92378ba42.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "4691",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797418800,
-          "focus": 0,
-          "title": "Salle de détente de Talos-II vol. 1",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/652b81ac798efaac202af95a389850b4.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133117843189469355&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133117843189469355%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DRecreationRoom",
             "linkType": 1
           }
         },
@@ -677,24 +640,6 @@
           }
         },
         {
-          "cid": "7260",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1796097600,
-          "focus": 0,
-          "title": "Nouvelle série\\nMonument de l'ombre",
-          "header": "Nouvelle série Monument de l'ombre",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261201/16f6ccad1f7d5bbae03567739152649d.jpg\" data-width=\"1650\" data-height=\"300\"><p>Cette mise à jour du mode de défi [Monument de l'ombre] proposera la nouvelle série [Despote transformé en arme], composée de deux niveaux : [Le mal révélé : Triaggelos] et [Le mal révélé : Nefarith], chaque niveau étant divisé en plusieurs niveaux de difficulté. [Le mal révélé] est une série spéciale du [Monument de l'ombre]. Pendant le défi, vous affronterez des boss renforcés, et les mécaniques de niveau évoluent selon le niveau de difficulté.</p><p></p><p><strong>▼// Disponibilité</strong></p><p>· [Le mal révélé : Triaggelos] : 2 décembre 2026 à 12 h (heure du serveur)</p><p>· [Le mal révélé : Nefarith] : 9 décembre 2026 à 4 h (heure du serveur)</p><p>※ Une fois ouverts, les niveaux de la série restent disponibles en permanence.</p><p></p><p><strong>▼// Récompenses de l'événement</strong></p><p>Pendant [Monument de l'ombre - Despote transformé en arme], terminez les défis de toutes les difficultés de chaque niveau pour obtenir des récompenses, telles qu'une [Marque de persévérance] et une [caisse de sélection de progression avancée II].</p><p></p><p><strong>▼// Critères de participation</strong></p><p>· Avoir terminé la mission principale [Chapitre I - Processus II : Ouvrir la voie]</p><p>· Niveau d'autorité ≥ 30</p><p></p><p><strong>▼// Détails du mode de jeu</strong></p><p>· Ce mode de défi du [Monument de l'ombre] introduit la nouvelle série [Despote transformé en arme], qui comprend 2 niveaux : [Le mal révélé : Triaggelos] et [Le mal révélé : Nefarith], disponibles successivement.</p><p>· Chaque défi de niveau est divisé en plusieurs niveaux de difficulté. Terminez le niveau de difficulté spécifique du niveau concerné pour débloquer les suivants. Les mécaniques de niveau évoluent selon le niveau de difficulté.</p><p>· Le 1er achèvement d'une difficulté élevée du niveau concerné est considéré comme l'achèvement des difficultés inférieures de ce niveau qui n'ont pas encore été terminées pour la première fois, et octroie les récompenses de 1er achèvement correspondantes.</p><p>· Terminez tous les niveaux de la série [Despote transformé en arme] en difficulté III pour obtenir une médaille gravée pour cette série. Terminez toutes les étapes de cette série en difficulté VI pour façonner cette médaille gravée.</p><p></p><p><strong>▼// Événement de défi à durée limitée [Révélation monumentale : tyrannie]</strong></p><p>· Dates de l'événement : Du 2 décembre 2026 à 12 h au 23 décembre 2026 à 4 h (heure du serveur)</p><p>· Date de mise à jour de l'événement : 9 décembre 2026 à 4 h (heure du serveur)</p><p>· Détails de l'événement : Après la sortie de la série [Monument de l'ombre - Despote transformé en arme], l'événement à durée limitée [Révélation monumentale : tyrannie] commencera. Pendant l'événement, terminez divers défis du [Monument de l'ombre] pour obtenir les récompenses de l'événement [Révélation monumentale : tyrannie].</p><p></p><p>※ Fuseau horaire du serveur Asia : UTC+8</p><p>※ Fuseau horaire du serveur Americas / Europe : UTC-5</p><p>※ Pour plus de détails à propos de l'événement, consultez le [centre d'événement] en jeu.</p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "2185",
           "format": "list",
           "type": 0,
@@ -728,24 +673,6 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261124/b77a52188685097c98861b9f3eb5b8d6.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Ces derniers temps, les habitants de Wuling disent souffrir d'hallucinations troublantes et déroutantes. Vous décidez de mener l'enquête. Peut-être ferez-vous une rencontre merveilleuse...</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Durée de l'événement</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Pendant toute la version [Rendez-vous dans le monde des champis]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Prérequis de participation</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Terminez la mission principale [Chapitre Ⅱ Processus Ⅵ : Des âmes sœurs, une même vision]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Détails de l'événement</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Terminez la mission annexe [Rêve de gaufres au miel] pour obtenir des [orobéryls], un [support cognitif de base], un [proto-èdre], un [ensemble INSP d'arme] et d'autres récompenses.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Une fois la page de l'événement retirée, vous pourrez toujours accomplir cette mission annexe depuis l'écran [Mission] et obtenir les récompenses si vous remplissez les prérequis de participation.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※ Fuseau horaire du serveur Asia : UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Fuseau horaire du serveur Americas / Europe : UTC-5</span></p>",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "1364",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "Chapeaux ! Champis ! CHAMPIGNONS !",
-          "header": "Chapeaux ! Champis ! CHAMPIGNONS !",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261120/2dc39576bfa8dd274f73acff4b58b530.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Dates de l'événement</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">À partir de la mise à jour de la version [Rendez-vous dans le monde des champis], jusqu'au 23 décembre 2026 à 12 h (heure du serveur)</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Récompenses de l'événement</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Terminez les missions pendant l'événement pour obtenir des récompenses incluant : des [orobéryls] et une [Marque de persévérance].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Conditions de participation</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Dans la mission annexe [Des gaufres à la rescousse : la rencontre], terminez l'objectif [Aller au barrage].</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Terminez la mission principale [Chapitre II - Processus VI : Des âmes sœurs, une même vision] pour débloquer la mission annexe indiquée [Des gaufres à la rescousse : la rencontre].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Détails de l'événement</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Au cours de l'événement, visitez la zone [Ancien barrage] dans la région de Wuling et terminez des missions d'événement, comme le déblocage de points TP et l'ouverture de caisses de Protocole, pour obtenir de belles récompenses.</span></p><p></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※Fuseau horaire du serveur Asia : UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Fuseau horaire du serveur Americas / Europe : UTC-5</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Pour plus de détails sur l'événement, consultez le [Centre d'événement] en jeu.</span></p>",
             "linkType": 1
           }
         },

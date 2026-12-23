@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "id-id",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:id-id",
-      "version": "5846ab8dd4da120ba38b40c7d2d348e4",
+      "version": "1e2f1cfd626edd038ad5ac83a792fa37",
       "onlineList": [
         {
           "cid": "9841",
@@ -69,6 +69,12 @@
           "needPopup": false
         },
         {
+          "cid": "3024",
+          "version": 1797917235,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "3025",
           "version": 1797319767,
           "needRedDot": true,
@@ -87,8 +93,8 @@
           "needPopup": false
         },
         {
-          "cid": "7263",
-          "version": 1795509983,
+          "cid": "0775",
+          "version": 1797842468,
           "needRedDot": true,
           "needPopup": false
         },
@@ -117,20 +123,8 @@
           "needPopup": false
         },
         {
-          "cid": "2188",
-          "version": 1795500657,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "6417",
           "version": 1797410671,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "4691",
-          "version": 1797415629,
           "needRedDot": true,
           "needPopup": false
         },
@@ -165,12 +159,6 @@
           "needPopup": false
         },
         {
-          "cid": "7260",
-          "version": 1796092693,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "2185",
           "version": 1795772416,
           "needRedDot": true,
@@ -179,12 +167,6 @@
         {
           "cid": "5505",
           "version": 1795502336,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "1364",
-          "version": 1795517752,
           "needRedDot": true,
           "needPopup": false
         },
@@ -232,7 +214,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1797609540,
+      "updatedAt": 1797998400,
       "list": [
         {
           "cid": "9841",
@@ -382,6 +364,24 @@
           }
         },
         {
+          "cid": "3024",
+          "format": "list",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 2,
+          "displayType": "rich_text",
+          "startAt": 1797994800,
+          "focus": 0,
+          "title": "Survei Terkait Pengalaman Versi",
+          "header": "Survei Terkait Pengalaman Versi",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261222/0f5902677acf0cf1acc4cc169184a0fa.jpg\" data-width=\"1650\" data-height=\"300\"><p>Kepada Endministrator, <br>Untuk mengumpulkan pendapat dan masukan darimu mengenai Arknights: Endfield, kami akan mengirimkan sebuah survei. Kami mengundangmu untuk mengisi survei ini berdasarkan pengalaman bermain kamu dan menyampaikan masukan berharga kepada kami. Setelah kamu berhasil mengirimkan survei, kami akan mengirimkan [Oroberyl] ×300 sebagai hadiah penyelesaian survei melalui Surat dalam game. <br><br><strong>▼// Syarat Partisipasi Survei: </strong><br>Membuka fitur [Pesan] <br><br><strong>▼// Waktu Distribusi Survei: </strong><br>24 Desember 2026, 12:00 (UTC+8)<br><br><strong>▼// Cara Mengakses Survei </strong><br>Setelah survei terkirim, kamu bisa menemukan Survei Terkait Pengalaman Versi [Menjumpaimu di Dunia Jamur] di [Surat] kamu. Klik [Menuju Survei] untuk mengisi dan membagikan masukan berharga darimu. <br>※ Jawaban survei tidak bisa diubah setelah dikirim. Silakan isi dengan saksama. <br><br>Untuk memastikan masukan darimu mencerminkan pengalaman bermain terbaru, pesan survei akan kedaluwarsa setelah jangka waktu tertentu. Pengisian survei memerlukan waktu sekitar 3–5 menit. Terima kasih atas waktu dan kesabaranmu. <br><br>Setiap saran berharga yang kamu bagikan akan membantu kami dalam meningkatkan kualitas game. Masukan darimu akan berperan penting dalam menciptakan pengalaman bermain Arknights: Endfield yang lebih baik untuk seluruh Endministrator. <br><br>Terima kasih atas minat dan dukunganmu terhadap Arknights: Endfield, Endministrator!<br></p>",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "3025",
           "format": "list",
           "type": 0,
@@ -436,20 +436,20 @@
           }
         },
         {
-          "cid": "7263",
+          "cid": "0775",
           "format": "list",
           "type": 0,
           "tab": "events",
           "orderType": 1,
-          "orderWeight": 2,
+          "orderWeight": 3,
           "displayType": "rich_text",
-          "startAt": 1795561200,
+          "startAt": 1797912000,
           "focus": 0,
-          "title": "Headhunt Khusus\\nParon, Ransel, dan Madu",
-          "header": "Headhunt Khusus [Paron, Ransel, dan Madu]",
+          "title": "Endmin! Ayo Sortir Hadiahnya!",
+          "header": "Endmin! Ayo Sortir Hadiahnya!",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/d9f0bf12e75af0023eb4bc8da64eb536.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Kepada Endministrator,&nbsp;<br>Selama Headhunt Khusus [Paron, Ransel, dan Madu], operator 6★ [Kay] termasuk dalam Rate NAIK!&nbsp;<br>Event sign in berbatas waktu [Wilderpaw Pengembara] akan terbuka pada saat yang sama. Sign in selama beberapa hari untuk mendapatkan imbalan seperti [Surat Izin HH Wilderpaw Pengembara] ×5. Anda juga bisa menukar untuk mendapatkan [Surat Izin HH Wilderpaw Pengembara] dengan diskon di [Bursa Kuota AIC]. Event uji coba operator [Latihan Pertarungan] juga akan tersedia selama periode ini.<br><br>▼//<strong>&nbsp;Detail Headhunt Khusus [Paron, Ransel, dan Madu]&nbsp;</strong><br>· Ketersediaan: Dibuka setelah pembaruan versi [Menjumpaimu di Dunia Jamur] – 23 Desember 2026 pukul 11.59 (waktu server)&nbsp;<br>· Kriteria Partisipasi: Menyelesaikan misi utama [Bab I Proses I: Tembus Kepungan]&nbsp;<br>· Headhunt Khusus [Paron, Ransel, dan Madu] menghadirkan operator 6★ Rate NAIK [Kay].&nbsp;<br>· Operator 6★ yang mungkin muncul dalam Headhunt Khusus [Paron, Ransel, dan Madu] termasuk: Kay / Argent Flow / Si / Ember / Lifeng / Ardelia / Last Rite / Pogranichnik.&nbsp;<br>· Dalam Headhunt Khusus [Paron, Ransel, dan Madu], Anda bisa menggunakan [Surat Izin HH Wilderpaw Pengembara], [Surat Izin HH Khusus], atau [Oroberyl] untuk melakukan headhunt.&nbsp;<br>※ Setelah 3 banner [Headhunt Khusus], operator 6★ Rate NAIK yang dihadirkan dalam banner [Headhunt Khusus] akan dihilangkan dari daftar operator yang mungkin muncul dalam [Headhunt Khusus]. Operator 6★ Rate NAIK ini juga tidak akan ditambahkan pada [Headhunt Biasa].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">▼//<strong>&nbsp;Imbalan [Headhunt Khusus]&nbsp;</strong><br>Dalam Headhunt Khusus [Paron, Ransel, dan Madu], lakukan sejumlah upaya headhunt untuk mendapatkan imbalan yang sesuai.<br>■<strong>&nbsp;Rekrutmen Mendesak&nbsp;</strong><br>· Setelah melakukan 30 upaya headhunt, Anda akan menerima bonus 10 upaya Rekrutmen Mendesak (yang dihitung sebagai 1 kali gratis untuk 10× upaya headhunt), yang hanya valid selama banner [Headhunt Khusus] ini, dan tidak berlaku untuk banner headhunt lain.&nbsp;<br>· Rate untuk mendapatkan operator melalui Rekrutmen Mendesak sama dengan drop rate dasar dari banner [Headhunt Khusus] ini, dan 10× upaya headhunt gratis dari Rekrutmen Mendesak memberikan jaminan untuk mendapatkan operator 5★ atau yang lebih tinggi.&nbsp;<br>· Upaya headhunt gratis sebanyak 10× dari Rekrutmen Mendesak tidak termasuk dalam jaminan untuk banner [Headhunt Khusus] ini atau yang lain, juga tidak akan ditambahkan pada total upaya headhunt yang dibutuhkan untuk mendapatkan imbalan [Headhunt Khusus].&nbsp;<br>■<strong>&nbsp;Dokumen Headhunt&nbsp;</strong><br>· Setelah melakukan 60 upaya headhunt, Anda akan menerima bonus [Dokumen Headhunt] ×1.&nbsp;<br>· Begitu persyaratan terpenuhi, [Dokumen Headhunt] akan terkirim otomatis ke Simpanan Barang Berharga Anda. Begitu banner [Headhunt Khusus] berikutnya dimulai, [Dokumen Headhunt] ini akan dikonversi otomatis menjadi Surat Izin HH Spesial ×10 dari banner [Headhunt Khusus] tersebut. Namun, Surat Izin HH ini juga akan kedaluwarsa setelah banner tersebut berakhir.&nbsp;<br>■<strong>&nbsp;Persembahan Token&nbsp;</strong><br>· Dalam tiap banner [Headhunt Khusus], tiap 240 upaya headhunt akan memberikan bonus [Token Rate NAIK operator 6★ yang hadir dalam banner tersebut] ×1.<br><br>▼//<strong>&nbsp;Detail Tiket Senjata&nbsp;</strong><br>Tiap upaya headhunt untuk operator juga memberikan [Tiket Senjata].&nbsp;<br>· Mendapatkan operator 6★ akan memberikan [Tiket Senjata] ×2.000.&nbsp;<br>· Mendapatkan operator 5★ akan memberikan [Tiket Senjata] ×200.&nbsp;<br>· Mendapatkan operator 4★ akan memberikan [Tiket Senjata] ×20.&nbsp;<br>※ [Tiket Senjata] bisa digunakan di [Pusat Akuisisi - Bursa Senjata].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">Selama Headhunt Khusus [Paron, Ransel, dan Madu], konten berikut juga akan tersedia:&nbsp;<br>▼//<strong>&nbsp;Event Sign In Berbatas Waktu [Wilderpaw Pengembara]&nbsp;</strong><br>Sign in selama total 7 hari untuk mendapatkan imbalan seperti [Surat Izin HH Wilderpaw Pengembara] ×5.<br><br>▼//<strong>&nbsp;Event Uji Coba Operator [Latihan Pertarungan]&nbsp;</strong><br>[Latihan Pertarungan] akan tersedia untuk mencoba operator 6★ [Kay]. Selesaikan stage yang ditentukan dengan tim prasetel yang mencakup operator uji coba untuk mengklaim [Oroberyl] ×100, [Kerat Pertahanan Senjata], [Tanda Kegigihan], dan imbalan lainnya. [Kerat Pertahanan Senjata] berisi Set Gear Level 60 Sempurna Penuh yang sangat cocok untuk operator uji coba saat ini.<br><br>▼//<strong>&nbsp;Catatan Khusus [Bursa Kuota AIC]&nbsp;</strong><br>[Bursa Kuota] akan memberikan penawaran khusus berbatas waktu. Anda bisa menggunakan [Kuota AIC] untuk membeli item seperti [Surat Izin HH Wilderpaw Pengembara] ×5.<br><br>※ Zona Waktu Server Asia: UTC+8&nbsp;<br>※ Zona Waktu Server Americas / Europe: UTC-5&nbsp;<br>※ Untuk detail headhunt selengkapnya, kunjungi layar [Headhunt] dalam game.&nbsp;<br>※ Untuk detail event selengkapnya, kunjungi [Pusat Event] dalam game.&nbsp;<br>※ Untuk detail mengenai [Bursa Kuota AIC], kunjungi [Pusat Akuisisi] dalam game.</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261221/0bc244a3c334e0a45017b099c1767270.png\" data-width=\"1650\" data-height=\"300\"><p><strong>▼// Waktu Event</strong><br>23 Desember 2026 pukul 12.00 (waktu server) - Sebelum pembaruan versi dan pemeliharaan<br><br><strong>▼// Imbalan Event</strong><br>Selesaikan misi selama event untuk mendapatkan imbalan termasuk [Oroberyl] dan [T-Cred].<br><br><strong>▼// Persyaratan Partisipasi</strong><br>Menyelesaikan misi utama [Bab I Proses I: Tembus Kepungan]<br><br><strong>▼// Detail Event</strong><br>· Kunjungi halaman event untuk menyortir kotak hadiah di atas sabuk angkut, mainkan berbagai stage, dan ambil banyak imbalan.<br><br>※ Zona Waktu Server Asia: UTC+8<br>※ Zona Waktu Server Americas / Europe: UTC-5<br>※ Silakan cek detail lebih lanjut di halaman.</p>",
             "linkType": 1
           }
         },
@@ -526,24 +526,6 @@
           }
         },
         {
-          "cid": "2188",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 3,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "Edisi Pengembara Santai",
-          "header": "Detail OBW [Edisi Pengembara Santai]",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/1ca364b538361547dc4ed74c0e8fa075.png\" data-width=\"1650\" data-height=\"300\"><p>Kepada Endministrator, <br>[Edisi Pengembara Santai] masih tersedia, dan peluang untuk mendapatkan senjata 6★ [Sweet Deal (Senjata Galah)] meningkat! <br><br><strong>▼// [Edisi Pengembara Santai] </strong><br>· Ketersediaan: Dibuka setelah pembaruan versi [Menjumpaimu di Dunia Jamur]; berakhir setelah 3 banner [Headhunt Khusus] (mulai dari [Paron, Ransel, dan Madu]) <br>· Kriteria Partisipasi: Menyelesaikan misi utama [Bab I Proses I: Tembus Kepungan] <br>· [Edisi Pengembara Santai] menghadirkan senjata 6★ Rate NAIK [Sweet Deal (Senjata Galah)]. <br>· Senjata 6★ yang mungkin muncul dalam [Edisi Pengembara Santai] termasuk: Sweet Deal (Senjata Galah) / Rapid Ascent (Pedang) / Valiant (Senjata Galah) / JET (Senjata Galah) / Detonation Unit (Unit Arts) / Wedge (Meriam Tangan) / Former Finery (Pedang Besar). <br><br><strong>▼// Imbalan [Edisi Senjata] </strong><br>Dalam tiap [Edisi Senjata], melakukan sejumlah edisi memberikan [Kerat Penawaran Senjata] (KP Senjata) spesifik dari banner atau [Senjata 6★ Rate NAIK] secara bergantian. Jumlah total dari edisi untuk imbalan Edisi Senjata ini akan direset begitu banner berakhir, dan tidak akan diteruskan ke banner [Edisi Senjata] yang lain. <br><br><strong>▼// Detail [Edisi Senjata] </strong><br>· Dalam [Edisi Senjata], kamu bisa menggunakan [Tiket Senjata] untuk mengajukan edisi. <br>· Tiap edisi memberikan 10 senjata acak dari daftar senjata yang tersedia, termasuk minimal satu senjata 5★ atau yang lebih tinggi. <br><br><strong>▼// Detail [Bursa Senjata] </strong><br>Dalam [Bursa Senjata], [Tiket Senjata] juga bisa digunakan untuk membeli senjata secara langsung. Beberapa senjata yang bisa dibeli akan diperbarui dari waktu ke waktu. Periksa informasi yang ditampilkan di layar [Pusat Akuisisi - Bursa Senjata] untuk mengetahui ketersediaan yang akurat. <br><br>※ Zona Waktu Server Asia: UTC+8 <br>※ Zona Waktu Server Americas / Europe: UTC-5 <br>※ Untuk detail lebih lanjut serta aturan imbalan, silakan kunjungi [Pusat Akuisisi - Bursa Senjata] di dalam game.<br></p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "6417",
           "format": "list",
           "type": 0,
@@ -559,25 +541,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261216/1b0c69763365d600c21910e6c2baf8fe.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "4691",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797418800,
-          "focus": 0,
-          "title": "Ruang Rekreasi Talos-II Vol. 1",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/81cd652e5869f346a354c811ba6b44d2.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133117843189469355&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133117843189469355%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DRecreationRoom",
             "linkType": 1
           }
         },
@@ -677,24 +640,6 @@
           }
         },
         {
-          "cid": "7260",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1796097600,
-          "focus": 0,
-          "title": "Pembaruan Seri\\nMonumen Umbra",
-          "header": "Pembaruan Seri Monumen Umbra",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261201/07fa200b6648365f30628f91c7326684.jpg\" data-width=\"1650\" data-height=\"300\"><p>Pembaruan mode tantangan [Monumen Umbra] ini akan memperkenalkan seri [Tiran Dipersenjatai] baru, yang terdiri atas 2 stage: [Kejahatan Terungkap: Triaggelos] dan [Kejahatan Terungkap: Nefarith], dan setiap stage dibagi menjadi beberapa tingkat kesulitan. [Kejahatan Terungkap] adalah seri khusus dari [Monumen Umbra]. Dalam tantangan, hadapi bos yang lebih kuat, serta mekanik stage yang berubah sesuai kenaikan tingkat kesulitan.</p><p></p><p><strong>▼// Ketersediaan</strong></p><p>· [Kejahatan Terungkap: Triaggelos]: 2 Desember 2026 pukul 12.00 (waktu server)</p><p>· [Kejahatan Terungkap: Nefarith]: 9 Desember 2026 pukul 04.00 (waktu server)</p><p>※ Setelah dibuka, stage seri tetap tersedia secara permanen.</p><p></p><p><strong>▼// Imbalan Event</strong></p><p>Selama [Monumen Umbra - Tiran Dipersenjatai], selesaikan tantangan semua tingkat kesulitan dari semua stage untuk mendapatkan imbalan termasuk: [Tanda Kegigihan] dan [Kerat Pilihan Progresi Tingkat Lanjut II].</p><p></p><p><strong>▼// Kriteria Partisipasi</strong></p><p>· Selesaikan misi utama [Bab I Proses II: Membuka Jalan]</p><p>· Level Otoritas ≥ 30</p><p></p><p><strong>▼// Detail Gameplay</strong></p><p>· Mode tantangan [Monumen Umbra] ini memperkenalkan seri [Tiran Dipersenjatai] baru, yang mencakup dari 2 stage, [Kejahatan Terungkap: Triaggelos] dan [Kejahatan Terungkap: Nefarith], yang akan tersedia secara berurutan.</p><p>· Setiap tantangan stage dibagi menjadi beberapa tingkat kesulitan. Selesaikan tingkat kesulitan tertentu dari stage yang sesuai untuk membuka tingkat berikutnya. Mekanik stage berubah seiring kenaikan tingkat kesulitan.</p><p>· Penyelesaian pertama kali pada tingkat kesulitan yang lebih tinggi dari stage yang sesuai dihitung sebagai penyelesaian tingkat kesulitan yang lebih rendah di stage tersebut yang belum diselesaikan pertama kali, sekaligus memberikan imbalan penyelesaian pertama kali yang sesuai.</p><p>· Selesaikan tiap stage dari seri [Tiran Dipersenjatai] pada Tingkat Kesulitan III untuk mendapatkan medali ukir untuk seri tersebut. Selesaikan tiap stage dari seri tersebut pada Tingkat Kesulitan VI untuk meratakan medali ukir.</p><p></p><p><strong>▼// Event Tantangan Berbatas Waktu [Pengungkapan Monumental: Tirani]</strong></p><p>· Waktu Event: 2 Desember 2026 pukul 12.00 – 23 Desember 2026 pukul 04.00 (waktu server)</p><p>· Waktu Pembaruan Event: 9 Desember 2026 pukul 04.00 (waktu server)</p><p>· Detail Event: Setelah perilisan seri [Monumen Umbra - Tiran Dipersenjatai], event berbatas waktu [Pengungkapan Monumental: Tirani] akan dimulai. Selama event, selesaikan berbagai tantangan [Monumen Umbra] untuk mendapatkan imbalan event [Pengungkapan Monumental: Tirani].</p><p></p><p>※ Zona Waktu Server Asia: UTC+8</p><p>※ Zona Waktu Server Americas / Europe: UTC-5</p><p>※ Untuk detail event lebih lanjut, kunjungi [Pusat Event] dalam game.</p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "2185",
           "format": "list",
           "type": 0,
@@ -728,24 +673,6 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261124/0fa1200dac071ad50c97c9876eb04e91.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Belakangan ini, warga Wuling sering melaporkan kejadian halusinasi yang cukup aneh dan membingungkan. Kamu pun memutuskan untuk menyelidiki insiden tersebut. Mungkin ada pertemuan penuh keajaiban yang menanti ...</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Waktu Event</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Selama versi [Menjumpaimu di Dunia Jamur] berlangsung</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Syarat Partisipasi</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Selesaikan misi utama [Bab Ⅱ Proses Ⅵ: Sependapat, Sepemikiran]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Detail Event</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Selesaikan misi sampingan [Aku Mimpi Wafel Madu] untuk mendapatkan [Oroberyl], [Unit Kognitif Dasar], [Protohedron], [Set INSP Senjata], dan imbalan lainnya.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Setelah halaman event dihapus, kamu masih bisa memainkan misi sampingan ini dari menu [Misi] dan mendapatkan imbalannya jika kamu memenuhi syarat partisipasi.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※ Zona Waktu Server Asia: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Zona Waktu Server Americas / Europe: UTC-5</span></p>",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "1364",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "Tudung! Jamur! FUNGI!",
-          "header": "Detail Event Panduan [Tudung! Jamur! FUNGI!]",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261120/32c42667eb4871200d8604ee6e2d307b.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Waktu Event</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Setelah pembaruan versi [Menjumpaimu di Dunia Jamur] – 23 Desember 2026 pukul 12.00 (waktu server)</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Imbalan Event</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Selesaikan misi selama event untuk mendapatkan imbalan termasuk: [Oroberyl] dan [Tanda Kegigihan].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Persyaratan Partisipasi</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Dalam misi sampingan [Wafel Penyelamat: Pertemuan], selesaikan target [Pergi ke bendungan]</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Selesaikan misi utama [Bab II Proses VI: Sependapat, Sepemikiran] untuk membuka misi sampingan [Wafel Penyelamat: Pertemuan]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Detail Event</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Selama event, kunjungi area [Bendungan Lama] di wilayah Wuling dan selesaikan misi event seperti membuka Titik TP dan membuka Kerat Protokol untuk mendapatkan imbalan berlimpah.</span></p><p></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※Zona Waktu Server Asia: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Zona Waktu Server Americas / Europe: UTC-5</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Untuk detail event lebih lanjut, kunjungi [Pusat Event] dalam game.</span></p>",
             "linkType": 1
           }
         },

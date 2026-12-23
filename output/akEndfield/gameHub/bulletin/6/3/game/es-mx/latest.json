@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "es-mx",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:es-mx",
-      "version": "5846ab8dd4da120ba38b40c7d2d348e4",
+      "version": "1e2f1cfd626edd038ad5ac83a792fa37",
       "onlineList": [
         {
           "cid": "9841",
@@ -69,6 +69,12 @@
           "needPopup": false
         },
         {
+          "cid": "3024",
+          "version": 1797917235,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "3025",
           "version": 1797319767,
           "needRedDot": true,
@@ -87,8 +93,8 @@
           "needPopup": false
         },
         {
-          "cid": "7263",
-          "version": 1795509983,
+          "cid": "0775",
+          "version": 1797842468,
           "needRedDot": true,
           "needPopup": false
         },
@@ -117,20 +123,8 @@
           "needPopup": false
         },
         {
-          "cid": "2188",
-          "version": 1795500657,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "6417",
           "version": 1797410671,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "4691",
-          "version": 1797415629,
           "needRedDot": true,
           "needPopup": false
         },
@@ -165,12 +159,6 @@
           "needPopup": false
         },
         {
-          "cid": "7260",
-          "version": 1796092693,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "2185",
           "version": 1795772416,
           "needRedDot": true,
@@ -179,12 +167,6 @@
         {
           "cid": "5505",
           "version": 1795502336,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "1364",
-          "version": 1795517752,
           "needRedDot": true,
           "needPopup": false
         },
@@ -232,7 +214,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1797609540,
+      "updatedAt": 1797998400,
       "list": [
         {
           "cid": "9841",
@@ -382,6 +364,24 @@
           }
         },
         {
+          "cid": "3024",
+          "format": "list",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 2,
+          "displayType": "rich_text",
+          "startAt": 1797994800,
+          "focus": 0,
+          "title": "Encuesta sobre la experiencia de la versión",
+          "header": "Encuesta sobre la experiencia de la versión",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261222/857c9bbaf74d0db1b8fb75e17850090b.png\" data-width=\"1650\" data-height=\"300\"><p>Hola, Endministrator: <br>Para conocer mejor tus opiniones y comentarios sobre Arknights: Endfield, te enviaremos una encuesta. Te invitamos a completarla con base en tu experiencia de juego y a compartir con nosotros tus valiosos comentarios. Una vez que envíes la encuesta correctamente, recibirás [Oroberilio] ×300 como recompensa por participar, que se enviarán por correo dentro del juego. <br><br><strong>▼//Requisito para participar en la encuesta: </strong><br>Desbloquea la función [Correo] <br><br><strong>▼// Tiempo de distribución de la encuesta: </strong><br>24 de diciembre de 2026 a las 12:00 (UTC+8)<br><br><strong>▼//Cómo acceder a la encuesta </strong><br>Una vez enviada, podrás encontrar la encuesta sobre la experiencia de la versión [Conociéndote en el Mundo de los Hongos] en tu [Correo]. Haz clic en [Ir a la encuesta] para completarla y compartir tu opinión. <br>※ Una vez enviadas, las respuestas no podrán modificarse, por lo que te recomendamos completarlas con cuidado. <br><br>Para garantizar que tus comentarios reflejen tu experiencia de juego más reciente, la encuesta enviada por correo será válida por un tiempo limitado, luego del cual caducará. Completar la encuesta te tomará aproximadamente entre 3 y 5 minutos. Gracias por tu tiempo y tu paciencia. <br><br>Cada sugerencia que compartas nos ayudará a mejorar el juego. Tu opinión será clave para crear una mejor experiencia de Arknights: Endfield para todos los Endministrators. <br><br>¡Gracias de nuevo por tu interés y apoyo continuos a Arknights: Endfield, Endministrator!<br></p>",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "3025",
           "format": "list",
           "type": 0,
@@ -436,20 +436,20 @@
           }
         },
         {
-          "cid": "7263",
+          "cid": "0775",
           "format": "list",
           "type": 0,
           "tab": "events",
           "orderType": 1,
-          "orderWeight": 2,
+          "orderWeight": 3,
           "displayType": "rich_text",
-          "startAt": 1795561200,
+          "startAt": 1797912000,
           "focus": 0,
-          "title": "Un yunque, una mochila y un tarro de miel",
-          "header": "Un yunque, una mochila y un tarro de miel",
+          "title": "¡Endmin! ¡Clasifiquemos los regalitos!",
+          "header": "¡Endmin! ¡Clasifiquemos los regalitos!",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/f569cde5bb13ed532757be46542c7526.png\" alt=\"\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Hola, Endministrator:&nbsp;<br>¡Durante la Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel], la operadora de 6★ [Kay] tendrá un aumento de probabilidad!&nbsp;<br>El evento de inicio de sesión por tiempo limitado [Garra Salvaje Errante] estará disponible de manera simultánea. Acumula inicios de sesión para obtener recompensas como [Permiso de C.R. de Garra Salvaje Errante] ×5. Además, [Intercambio de cuotas del CAI] ofrecerá un intercambio con descuento para el [Permiso de C.R. de Garra Salvaje Errante]. El evento de prueba de operador [Simulacros de combate] también estará disponible durante este periodo.<br><br>▼//<strong>&nbsp;Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel]&nbsp;</strong><br>· Disponibilidad: Comienza después de la actualización de la versión [Conociéndote en el Mundo de los Hongos] y hasta el 23 de diciembre de 2026 a las 11:59 (hora del servidor)&nbsp;<br>· Criterio de participación: completar la misión principal [Capítulo I Proceso I: Rompiendo el asedio]&nbsp;<br>· La Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel] incluye a la operadora de 6★ [Kay] con aumento de probabilidad.&nbsp;<br>· Los operadores de 6★ que pueden aparecer en la Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel] son los siguientes: Kay / Argent Flow / Si / Ember / Lifeng / Ardelia / Last Rite / Pogranichnik.&nbsp;<br>· En la Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel], puedes usar el [Permiso de C.R. de Garra Salvaje Errante], el [Permiso de C.R. certificada] u [Oroberilios] para realizar la caza de reclutas.&nbsp;<br>※ Después de 3 banners de [Caza de reclutas certificada], el operador de 6★ con aumento de probabilidad incluido en un banner de [Caza de reclutas certificada] se eliminará de la lista de operadores que podrían aparecer en [Caza de reclutas certificada]. Tampoco se añadirá a este operador de 6★ con aumento de probabilidad a [Caza de reclutas básica].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">▼//<strong>&nbsp;Recompensas de [Caza de reclutas certificada]&nbsp;</strong><br>En la Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel], haz un determinado número de intentos de caza de reclutas para obtener las recompensas correspondientes.<br>■<strong>&nbsp;Reclutamiento urgente&nbsp;</strong><br>· Después de realizar 30 intentos de caza de reclutas, recibirás 10 intentos de Reclutamiento urgente adicionales (que cuentan como 1 intento de caza de reclutas ×10 gratuito). Esto solo será válido durante este banner de [Caza de reclutas certificada] y no se traspasa a los demás banners de caza de reclutas.&nbsp;<br>· Los índices para obtener operadores mediante Reclutamiento urgente son iguales a los índices de obtención base de [Caza de reclutas certificada], y el intento gratuito de caza de reclutas ×10 garantiza un operador de 5★ o superior.&nbsp;<br>· Este intento gratuito de caza de reclutas ×10, otorgado por el Reclutamiento urgente, no cuenta para la garantía de este u otros banners de [Caza de reclutas certificada]. Tampoco se añadirá a la cantidad total de intentos de caza de reclutas requerida para obtener recompensas de [Caza de reclutas certificada].&nbsp;<br>■<strong>&nbsp;Expediente de caza de reclutas&nbsp;</strong><br>· Tras realizar 60 intentos de caza de reclutas, recibirás un [Expediente de caza de reclutas] adicional.&nbsp;<br>· Una vez que se cumplan los requisitos, el [Expediente de caza de reclutas] se enviará automáticamente a tu Reserva de objetos de valor. Cuando comience el siguiente banner de [Caza de reclutas certificada], el [Expediente de caza de reclutas] se convertirá automáticamente en 10 Permisos de C.R. especial de dicho banner de [Caza de reclutas certificada]. Sin embargo, estos permisos también caducarán cuando termine el banner.&nbsp;<br>■<strong>&nbsp;Tributo de fichas&nbsp;</strong><br>· En cada banner de [Caza de reclutas certificada], por cada 240 intentos de caza de reclutas, recibirás una bonificación de [Ficha del operador de 6★ con aumento de probabilidad incluida en dicho banner] ×1.<br><br>▼//<strong>&nbsp;Detalles de Boletos de Arsenal&nbsp;</strong><br>Cada intento de caza de reclutas de operadores también otorga [Boletos de Arsenal].&nbsp;<br>· Al adquirir un operador de 6★, recibes [Boleto de Arsenal] ×2000.&nbsp;<br>· Al adquirir un operador de 5★, recibes [Boleto de Arsenal] ×200.&nbsp;<br>· Al adquirir un operador de 4★, recibes [Boleto de Arsenal] ×20.&nbsp;<br>※ Puedes gastar los [Boletos de Arsenal] en el [Centro de adquisición: Intercambio de Arsenal].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">Durante Caza de reclutas certificada [Un yunque, una mochila y un tarro de miel], el siguiente contenido también estará disponible:&nbsp;<br>▼//<strong>&nbsp;Evento de inicio de sesión por tiempo limitado [Garra Salvaje Errante]&nbsp;</strong><br>Inicia sesión durante 7 días en total para obtener recompensas como [Permiso de C.R. de Garra Salvaje Errante] ×5.<br><br>▼//<strong>&nbsp;Evento de prueba de operador [Simulacros de combate]&nbsp;</strong><br>[Simulacros de combate] estará disponible y podrás probar a la operadora de 6★ [Kay]. Completa la etapa indicada con un equipo preestablecido que incluya a la operadora de la prueba para reclamar [Oroberilio] ×100, [Caja de defensa de Arsenal], [Marca de perseverancia], y otras recompensas. La [Caja de defensa de Arsenal] contiene un conjunto de equipamiento de nivel 60 completamente elaborado, ideal para la operadora de prueba actual.<br><br>▼//<strong>&nbsp;Nota especial del [Intercambio de cuotas del CAI]&nbsp;</strong><br>El [Intercambio de cuotas] ofrecerá descuentos especiales por tiempo limitado. Puedes gastar [cuotas del CAI] para comprar objetos como [Permiso de C.R. de Garra Salvaje Errante] ×5.<br><br>※ Zona horaria del servidor Asia: UTC +8&nbsp;<br>※ Zona horaria del servidor Americas / Europe: UTC -5&nbsp;<br>※ Para obtener más información sobre la caza de reclutas, consulta la pantalla de [Caza de reclutas] del juego.&nbsp;<br>※ Para obtener más detalles del evento, consulta el [Centro de eventos] del juego.&nbsp;<br>※ Para obtener más información del [Intercambio de cuotas del CAI], consulta el [Centro de adquisición] del juego.</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261221/d0cd59f8cdf475538626a060bb414097.png\" data-width=\"1650\" data-height=\"300\"><p><strong>▼// Periodo del evento</strong><br>Del 23 de diciembre de 2026 a las 12:00 (hora del servidor) hasta antes de la actualización de la versión y del mantenimiento<br><br><strong>▼// Recompensas del evento</strong><br>Completa misiones durante el evento para obtener recompensas como: [Oroberilios] y [T-Creds].<br><br><strong>▼// Requisitos de participación</strong><br>Completa la misión principal [Capítulo I Proceso I: Rompiendo el asedio]<br><br><strong>▼// Detalles del evento</strong><br>· Visita la página del evento para clasificar cajas de regalos en las cintas transportadoras, superar diferentes etapas y obtener recompensas valiosas.<br><br>※ Zona horaria del servidor Asia: UTC+8<br>※ Zona horaria del servidor Americas / Europe: UTC-5<br>※ Consulta la página para más detalles.</p>",
             "linkType": 1
           }
         },
@@ -526,24 +526,6 @@
           }
         },
         {
-          "cid": "2188",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 3,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "Solicitud de Viajera casual",
-          "header": "Detalles OTL de la [Solicitud de Viajera casual]",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/1f7ae881204a11bd67d89bfad36f21a6.png\" data-width=\"1650\" data-height=\"300\"><p>Hola, Endministrator: <br>Durante el periodo de disponibilidad de [Solicitud de Viajera casual], ¡aumenta la probabilidad de obtener el arma de 6★ [Oferta dulce (arma de asta)]! <br><br><strong>▼// [Solicitud de Viajera casual] </strong><br>· Disponibilidad: Comienza después de la actualización de la versión [Conociéndote en el Mundo de los Hongos]; termina tras 3 banners de [Caza de reclutas certificada] (empezando a partir de [Un yunque, una mochila y un tarro de miel]) <br>· Requisitos de participación: completa la misión principal [Capítulo I Proceso I: Rompiendo el asedio]. <br>· [Solicitud de Viajera casual] incluye el arma de 6 ★ con aumento de probabilidad [Oferta dulce (arma de asta)]. <br>· Las armas de 6★ que pueden aparecer en [Solicitud de Viajera casual] incluyen: Oferta dulce (arma de asta) / Ascenso rápido (espada) / Valiente (arma de asta) / JET (arma de asta) / Unidad de detonación (Unidad de las Artes) / Cuña (cañón de mano) / Antigua fineza (gran espada). <br><br><strong>▼// Recompensas de [Solicitud de Arsenal] </strong><br>En cada [Solicitud de Arsenal], al completar un número determinado de solicitudes, se obtendrá la [Caja de ofrenda de armas] (CO de armas) específica del banner o el [arma de 6★ con aumento de probabilidad] en orden alterno. El número total de solicitudes para estas recompensas de Solicitud de Arsenal se restablecerá una vez que finalice el banner y no se transferirá a otros banners de [Solicitud de Arsenal]. <br><br><strong>▼// Detalles de [Solicitud de Arsenal] </strong><br>· En [Solicitud de Arsenal], puedes gastar [Boletos de Arsenal] para enviar una solicitud. <br>· Cada solicitud otorga 10 armas al azar de la lista de armas disponibles, que incluye al menos un arma de 5★ o más. <br><br><strong>▼// Detalles del [Intercambio de Arsenal] </strong><br>En [Intercambio de Arsenal], el [Boleto de Arsenal] también se puede usar para comprar armas directamente. Algunas armas a la venta pueden actualizarse de vez en cuando. Consulta la información que se muestra en la pantalla [Centro de adquisición: Intercambio de Arsenal] para saber qué hay disponible.<br><br>※ Zona horaria del servidor Asia: UTC+8 <br>※ Zona horaria del servidor Americas / Europe: UTC-5 <br>※ Visita el [Centro de adquisición: Intercambio de Arsenal] para conocer más detalles y reglas de las recompensas.<br></p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "6417",
           "format": "list",
           "type": 0,
@@ -559,25 +541,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261216/3bff0fa31a93742f184ebe9a1eddb3e4.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "4691",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797418800,
-          "focus": 0,
-          "title": "Sala de recreación de Talos-II, vol. 1",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/5187165f33218bfb962d18cbe6ff55db.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133117843189469355&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133117843189469355%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DRecreationRoom",
             "linkType": 1
           }
         },
@@ -677,24 +640,6 @@
           }
         },
         {
-          "cid": "7260",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1796097600,
-          "focus": 0,
-          "title": "Actualización de serie\\nMonumento del Umbral",
-          "header": "Actualización de serie Monumento del Umbral",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261201/fa986b569e54ce333ad563cc95a4f787.jpg\" data-width=\"1650\" data-height=\"300\"><p>Esta actualización del modo de desafío [Monumento del Umbral] presenta la nueva serie [Déspota armado], que incluye 2 etapas: [Maldad al descubierto: Triaggelos] y [Maldad al descubierto: Nefarith], y cada etapa se divide en varios niveles de dificultad. [Maldad al descubierto] es una serie especial de [Monumento del Umbral]. Durante el desafío, te enfrentarás a jefes más poderosos, y las mecánicas de escenario cambian conforme aumenta el nivel de dificultad.</p><p></p><p><strong>▼// Disponibilidad</strong></p><p>· [Maldad al descubierto: Triaggelos]: 2 de diciembre de 2026 a las 12:00 (hora del servidor)</p><p>· [Maldad al descubierto: Nefarith]: 9 de diciembre de 2026 a las 4:00 (hora del servidor)</p><p>※ Tras su apertura, las etapas de la serie permanecen disponibles de forma permanente.</p><p></p><p><strong>▼// Recompensas del evento</strong></p><p>Durante [Monumento del Umbral - Déspota armado], completa los desafíos de todos los niveles de dificultad de todas las etapas para obtener recompensas como: [Marca de perseverancia] y [Caja de selección de progresión avanzada Ⅱ].</p><p></p><p><strong>▼// Criterio de participación</strong></p><p>· Completa la misión principal [Capítulo I Proceso II: Pavimentando el camino]</p><p>· Nivel de autoridad ≥ 30</p><p></p><p><strong>▼// Detalles de jugabilidad</strong></p><p>· Este modo de desafío de [Monumento del Umbral] presentará la nueva serie [Déspota armado], que incluye 2 etapas: [Maldad al descubierto: Triaggelos] y [Maldad al descubierto: Nefarith], disponibles de manera secuencial.</p><p>· Cada desafío de etapa se divide en varios niveles de dificultad. Supera un nivel de dificultad específico de la etapa correspondiente para desbloquear los siguientes. Las mecánicas del escenario cambian conforme aumenta el nivel de dificultad.</p><p>· Al superar por primera vez un nivel de dificultad alto de la etapa correspondiente, se considerará que también superaste los niveles de dificultad inferiores de esa etapa que aún no habías superado por primera vez, y recibirás las recompensas de primera vez correspondientes.</p><p>· Completa todas las etapas de la serie [Déspota armado] en Dificultad Ⅲ para obtener una medalla grabada de esa serie. Completa todas las etapas de dicha serie en Dificultad Ⅵ para adornar la medalla grabada.</p><p></p><p><strong>▼// Evento de desafío por tiempo limitado [Revelación monumental: Tiranía]</strong></p><p>· Duración del evento: del 2 de diciembre de 2026 a las 12:00 al 23 de diciembre de 2026 a las 4:00 (hora del servidor)</p><p>· Fecha y hora de actualización del evento: 9 de diciembre de 2026 a las 4:00 (hora del servidor)</p><p>· Detalles del evento: Tras el lanzamiento de la serie [Monumento del Umbral - Déspota armado], comenzará el evento por tiempo limitado [Revelación monumental: Tiranía]. Durante el evento, completa varios desafíos de [Monumento del Umbral] para obtener las recompensas del evento [Revelación monumental: Tiranía].</p><p></p><p>※ Zona horaria del servidor Asia: UTC+8</p><p>※ Zona horaria del servidor Americas / Europe: UTC -5</p><p>※ Para más detalles del evento, consulta el [Centro de eventos] dentro del juego.</p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "2185",
           "format": "list",
           "type": 0,
@@ -728,24 +673,6 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261124/9cf5fa459166d8f305d1f4819d7fa791.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Recientemente, los ciudadanos de Wuling han informado alucinaciones bastante desconcertantes y confusas. Decides investigar el incidente. Tal vez te espera un encuentro asombroso...</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Duración del evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Durante toda la versión [Conociéndote en el Mundo de los Hongos]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Requisitos de participación</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Completar la misión principal [Capítulo Ⅱ, Proceso Ⅵ: Almas afines que comparten una visión]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Detalles del evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Completa la misión secundaria [Sueño con waffles con miel] para obtener [Oroberilios], [Portador cognitivo elemental], [Protoedro], [Set de inspector de armas] y otras recompensas.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Cuando la página del evento ya no esté disponible, aún podrás jugar esta misión secundaria desde [Misión] y obtener las recompensas si cumples con los requisitos de participación.</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※ Zona horaria del servidor Asia: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Zona horaria del servidor Americas / Europe: UTC-5</span></p>",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "1364",
-          "format": "list",
-          "type": 0,
-          "tab": "events",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "rich_text",
-          "startAt": 1795561200,
-          "focus": 0,
-          "title": "¡Sombrerillos! ¡Setas! ¡HONGOS!",
-          "header": "¡Sombrerillos! ¡Setas! ¡HONGOS!",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261120/af56c65b195ac58d9ea2867b3122c915.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Periodo del evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Después de la actualización de la versión [Conociéndote en el Mundo de los Hongos] hasta el 23 de diciembre de 2026 a las 12:00 (hora del servidor)</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Recompensas del evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Completa las misiones durante el evento para obtener recompensas como [Oroberilios] y [Marca de Perseverancia].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Requisitos de participación</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">En la misión secundaria [Waffles al rescate: El encuentro], completa el objetivo [Ve a la presa].</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Completa la misión principal [Capítulo II Proceso Ⅵ: Almas afines que comparten una visión] para desbloquear la misión secundaria especificada [Waffles al rescate: El encuentro].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Detalles del evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Durante el evento, visita el área de la [Presa Antigua] en la región de Wuling y completa misiones del evento, como desbloquear Puntos de TP y abrir Cajas protocolares para obtener abundantes recompensas.</span></p><p></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※Zona horaria del servidor Asia: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Zona horaria del servidor Americas / Europe: UTC-5</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Para obtener más detalles sobre el evento, consulta el [Centro de eventos] en el juego.</span></p>",
             "linkType": 1
           }
         },
