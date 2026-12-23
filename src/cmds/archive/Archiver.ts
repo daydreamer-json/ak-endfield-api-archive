@@ -22,6 +22,7 @@ import type {
   MirrorFileEntry,
   MirrorFileResEntry,
   MirrorFileResPatchEntry,
+  StoredData,
 } from './types.js';
 import { downloadRawFile, readHistoryEntries, saveResultWithHistory } from './utils.js';
 
@@ -106,7 +107,7 @@ export class Archiver {
 
       const legacyPatchPath = path.join(gameDir, 'all_patch.json');
       if (await Bun.file(legacyPatchPath).exists()) {
-        const legacyPatch = await readHistoryEntries<LatestGameResponse>(gameDir, 'all_patch.json');
+        const legacyPatch = (await Bun.file(legacyPatchPath).json()) as StoredData<LatestGameResponse>[];
         for (const e of legacyPatch) {
           await saveResultWithHistory(
             patchSubPaths,
