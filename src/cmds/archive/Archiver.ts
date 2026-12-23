@@ -265,6 +265,8 @@ export class Archiver {
             prettyRsp,
             {
               saveLatest: !isLatestWrote,
+              // resource_keys is re-encrypted with a random IV on every response (plaintext is constant); ignore it for diffs but keep the value in saved files.
+              ignoreRules: [...DIFF_IGNORE_RULES, { path: ['rsp', 'resource_keys'] }],
             },
           );
           isLatestWrote = true;
@@ -620,6 +622,10 @@ export class Archiver {
     );
     const pendingDb: AssetToMirrorRes[] = await Bun.file(pendingDbPath).json();
     const pendingPatchDb: AssetToMirrorResPatch[] = await Bun.file(pendingPatchDbPath).json();
+    const dbMd5Set = new Set(db.map((e) => e.md5));
+    const patchDbKeySet = new Set(patchDb.map((e) => `${e.md5Old}/${e.md5New}`));
+    const pendingMd5Set = new Set(pendingDb.map((e) => e.md5));
+    const pendingPatchKeySet = new Set(pendingPatchDb.map((e) => `${e.md5Old}/${e.md5New}`));
 
     for (const channel of uniqueTargets) {
       for (const platform of platforms) {
@@ -633,9 +639,11 @@ export class Archiver {
           'all.json',
         );
         if (!(await Bun.file(apiResAllPath).exists())) continue;
-        const apiResAll = ((await Bun.file(apiResAllPath).json()) as StoredData<LatestGameResourcesResponse>[])
+        const apiResAllRaw = ((await Bun.file(apiResAllPath).json()) as StoredData<LatestGameResourcesResponse>[])
           .map((e) => e.rsp.resources)
           .flat();
+        const apiResAll = [...new Map(apiResAllRaw.map((e) => [`${e.path}/${e.name}`, e])).values()];
+        logger.debug(`Scanning game res VFS: ch${channel} ${platform} (${apiResAll.length} unique resource entries)`);
         for (const apiResEntry of apiResAll) {
           const indexJsonPath = path.join(
             outputDir,
@@ -646,8 +654,8 @@ export class Archiver {
           if (!(await Bun.file(indexJsonPath).exists())) continue;
           const indexJson: IResEndfield.ResourceIndex = await Bun.file(indexJsonPath).json();
           for (const resFile of indexJson.files) {
-            if (db.some((e) => e.md5 === resFile.md5)) continue;
-            if (pendingDb.some((e) => e.md5 === resFile.md5)) continue;
+            if (dbMd5Set.has(resFile.md5) || pendingMd5Set.has(resFile.md5)) continue;
+            pendingMd5Set.add(resFile.md5);
             pendingDb.push({
               md5: resFile.md5,
               name: `VFS_${apiResEntry.version}_${resFile.md5}.${path.extname(resFile.name).slice(1)}`,
@@ -665,8 +673,9 @@ export class Archiver {
               const md5Old = patch.base_md5;
               const size = patch.patch_size;
               const url = `${apiResEntry.path}/Patch/${patch.patch}`;
-              if (patchDb.some((e) => e.md5Old === md5Old && e.md5New === md5New)) continue;
-              if (pendingPatchDb.some((e) => e.md5Old === md5Old && e.md5New === md5New)) continue;
+              const patchKey = `${md5Old}/${md5New}`;
+              if (patchDbKeySet.has(patchKey) || pendingPatchKeySet.has(patchKey)) continue;
+              pendingPatchKeySet.add(patchKey);
               pendingPatchDb.push({ md5Old, md5New, size, url });
             }
           }

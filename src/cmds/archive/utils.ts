@@ -9,7 +9,7 @@ import type { StoredData } from './types.js';
 export function getObjectDiff(
   obj1: any,
   obj2: any,
-  ignoreRules: { path: string[]; pattern: RegExp }[] = [],
+  ignoreRules: { path: string[]; pattern?: RegExp }[] = [],
   currentPath: string[] = [],
 ) {
   const diff: any = {};
@@ -25,7 +25,9 @@ export function getObjectDiff(
       (r) => r.path.length === fullPath.length && r.path.every((p, i) => p === '*' || p === fullPath[i]),
     );
 
-    if (rule && typeof val1 === 'string' && typeof val2 === 'string') {
+    if (rule && rule.pattern === undefined) continue;
+
+    if (rule && rule.pattern && typeof val1 === 'string' && typeof val2 === 'string') {
       const normalized1 = val1.replace(rule.pattern, '');
       const normalized2 = val2.replace(rule.pattern, '');
       if (normalized1 === normalized2) continue;
@@ -47,7 +49,7 @@ export async function saveResultWithHistory<T>(
   data: { req: any; rsp: T },
   options: {
     saveLatest?: boolean;
-    ignoreRules?: { path: string[]; pattern: RegExp }[];
+    ignoreRules?: { path: string[]; pattern?: RegExp }[];
     allFileName?: string;
   } = {},
 ) {
