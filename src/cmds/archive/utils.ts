@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { readdir, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import ky, { HTTPError } from 'ky';
 import { DateTime } from 'luxon';
@@ -43,56 +45,161 @@ export function getObjectDiff(
   return diff;
 }
 
+type IgnoreRule = { path: string[]; pattern?: RegExp };
+
+export interface HistoryIndexEntry {
+  id: string;
+  updatedAt: string;
+  file: string;
+  hash: string;
+}
+
+function normalizeForHash(value: any, ignoreRules: IgnoreRule[], currentPath: string[] = []): any {
+  if (Array.isArray(value)) return value.map((v, i) => normalizeForHash(v, ignoreRules, [...currentPath, String(i)]));
+  if (value !== null && typeof value === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [key, val] of Object.entries(value)) {
+      const p = [...currentPath, key];
+      const rule = ignoreRules.find(
+        (r) => r.path.length === p.length && r.path.every((seg, i) => seg === '*' || seg === p[i]),
+      );
+      if (rule && rule.pattern === undefined) continue;
+      out[key] =
+        rule && rule.pattern && typeof val === 'string'
+          ? val.replace(rule.pattern, '')
+          : normalizeForHash(val, ignoreRules, p);
+    }
+    return out;
+  }
+  return value;
+}
+
+function canonicalJson(value: any): string {
+  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(',')}]`;
+  if (value !== null && typeof value === 'object') {
+    return `{${Object.keys(value)
+      .sort()
+      .map((k) => `${JSON.stringify(k)}:${canonicalJson(value[k])}`)
+      .join(',')}}`;
+  }
+  return JSON.stringify(value) ?? 'null';
+}
+
+export function rspHash(rsp: unknown, ignoreRules: IgnoreRule[] = []): string {
+  return createHash('sha256')
+    .update(canonicalJson(normalizeForHash({ rsp }, ignoreRules)))
+    .digest('hex');
+}
+
+function historyId(updatedAt: string, hash: string): string {
+  return `${new Date(updatedAt).toISOString().replace(/[:.]/g, '-')}-${hash.slice(0, 8)}`;
+}
+
+async function loadHistoryIndex(dir: string): Promise<HistoryIndexEntry[] | null> {
+  const f = Bun.file(path.join(dir, 'history', 'index.json'));
+  if (!(await f.exists())) return null;
+  return (await f.json()) as HistoryIndexEntry[];
+}
+
+async function writeHistoryIndex(dir: string, index: HistoryIndexEntry[]) {
+  index.sort((a, b) => (a.updatedAt < b.updatedAt ? -1 : a.updatedAt > b.updatedAt ? 1 : 0));
+  await Bun.write(path.join(dir, 'history', 'index.json'), JSON.stringify(index, null, 2));
+}
+
+export async function readHistoryEntries<T>(dir: string, legacyFileName = 'all.json'): Promise<StoredData<T>[]> {
+  const index = await loadHistoryIndex(dir);
+  if (index !== null) {
+    const out: StoredData<T>[] = [];
+    for (const e of index) {
+      const f = await Bun.file(path.join(dir, e.file)).json();
+      out.push({ updatedAt: e.updatedAt, req: f.req, rsp: f.rsp });
+    }
+    return out;
+  }
+  const legacy = Bun.file(path.join(dir, legacyFileName));
+  if (await legacy.exists()) return (await legacy.json()) as StoredData<T>[];
+  return [];
+}
+
+export async function convertLegacyDir(
+  dir: string,
+  ignoreRules: IgnoreRule[] = [],
+  legacyFileName = 'all.json',
+): Promise<boolean> {
+  if ((await loadHistoryIndex(dir)) !== null) return false;
+  const legacyPath = path.join(dir, legacyFileName);
+  const legacyFile = Bun.file(legacyPath);
+  if (!(await legacyFile.exists())) return false;
+  const entries = (await legacyFile.json()) as StoredData<unknown>[];
+  const seen = new Set<string>();
+  const index: HistoryIndexEntry[] = [];
+  for (const entry of entries) {
+    const hash = rspHash(entry.rsp, ignoreRules);
+    if (seen.has(hash)) continue;
+    seen.add(hash);
+    const id = historyId(entry.updatedAt, hash);
+    await Bun.write(
+      path.join(dir, 'history', `${id}.json`),
+      JSON.stringify({ req: entry.req, rsp: entry.rsp }, null, 2),
+    );
+    index.push({ id, updatedAt: entry.updatedAt, file: `history/${id}.json`, hash });
+  }
+  await writeHistoryIndex(dir, index);
+  const written = await readHistoryEntries(dir);
+  const writtenHashes = written.map((e) => rspHash(e.rsp, ignoreRules)).sort();
+  const expectedHashes = [...seen].sort();
+  if (writtenHashes.length !== expectedHashes.length || writtenHashes.some((h, i) => h !== expectedHashes[i])) {
+    throw new Error(`Legacy conversion verification failed for ${dir}`);
+  }
+  await unlink(legacyPath);
+  for (const name of await readdir(dir)) {
+    if (/^v.+\.json$/.test(name)) await unlink(path.join(dir, name));
+  }
+  return true;
+}
+
 export async function saveResultWithHistory<T>(
   subPaths: string[],
   version: string | null,
   data: { req: any; rsp: T },
   options: {
     saveLatest?: boolean;
-    ignoreRules?: { path: string[]; pattern?: RegExp }[];
+    ignoreRules?: IgnoreRule[];
     allFileName?: string;
   } = {},
 ) {
+  void version;
   const { saveLatest = true, ignoreRules = [], allFileName = 'all.json' } = options;
   const outputDir = argvUtils.getArgv()['outputDir'];
-  const filePathBase = path.join(outputDir, ...subPaths);
+  const dir = path.join(outputDir, ...subPaths);
   const dataStr = JSON.stringify(data, null, 2);
 
-  // 1. Save v{version}.json and latest.json if changed
-  const filesToCheck: string[] = [];
-  if (version) filesToCheck.push(path.join(filePathBase, `v${version}.json`));
-  if (saveLatest) filesToCheck.push(path.join(filePathBase, 'latest.json'));
+  await convertLegacyDir(dir, ignoreRules, allFileName);
 
-  for (const filePath of filesToCheck) {
-    const file = Bun.file(filePath);
-    if (!(await file.exists())) {
-      await Bun.write(filePath, dataStr);
+  if (saveLatest) {
+    const latestPath = path.join(dir, 'latest.json');
+    const latestFile = Bun.file(latestPath);
+    if (!(await latestFile.exists())) {
+      await Bun.write(latestPath, dataStr);
     } else {
-      const currentData = await file.json();
+      const currentData = await latestFile.json();
       const diff = getObjectDiff({ rsp: currentData.rsp }, { rsp: data.rsp }, ignoreRules);
       if (Object.keys(diff).length > 0) {
-        logger.trace(`Diff detected in ${filePath}:`, JSON.stringify(diff, null, 2));
-        await Bun.write(filePath, dataStr);
+        logger.trace(`Diff detected in ${latestPath}:`, JSON.stringify(diff, null, 2));
+        await Bun.write(latestPath, dataStr);
       }
     }
   }
 
-  // 2. Update all.json history
-  const allFilePath = path.join(filePathBase, allFileName);
-  const allFile = Bun.file(allFilePath);
-  let allData: StoredData<T>[] = (await allFile.exists()) ? await allFile.json() : [];
-
-  const exists = allData.some((e) => {
-    const diff = getObjectDiff({ rsp: e.rsp }, { rsp: data.rsp }, ignoreRules);
-    return Object.keys(diff).length === 0;
-  });
-
-  if (!exists) {
-    allData.push({ updatedAt: DateTime.now().toISO(), ...data });
-    await Bun.write(allFilePath, JSON.stringify(allData, null, 2));
-    return true; // was updated
-  }
-  return false;
+  const index = (await loadHistoryIndex(dir)) ?? [];
+  const hash = rspHash(data.rsp, ignoreRules);
+  if (index.some((e) => e.hash === hash)) return false;
+  const now = DateTime.now().toISO();
+  const id = historyId(now, hash);
+  await Bun.write(path.join(dir, 'history', `${id}.json`), JSON.stringify({ req: data.req, rsp: data.rsp }, null, 2));
+  index.push({ id, updatedAt: now, file: `history/${id}.json`, hash });
+  await writeHistoryIndex(dir, index);
+  return true;
 }
 
 export async function downloadRawFile(url: string): Promise<{ isWrote: boolean; localPath: string }> {

@@ -1,5 +1,5 @@
+import { unlink } from 'node:fs/promises';
 import path from 'node:path';
-import { DateTime } from 'luxon';
 import PQueue from 'p-queue';
 import semver from 'semver';
 import type * as IResEndfield from '../../types/api/akEndfield/Res.js';
@@ -22,9 +22,8 @@ import type {
   MirrorFileEntry,
   MirrorFileResEntry,
   MirrorFileResPatchEntry,
-  StoredData,
 } from './types.js';
-import { downloadRawFile, getObjectDiff, saveResultWithHistory } from './utils.js';
+import { downloadRawFile, readHistoryEntries, saveResultWithHistory } from './utils.js';
 
 export class Archiver {
   private assetsToMirror: AssetToMirror[] = [];
@@ -99,17 +98,31 @@ export class Archiver {
     logger.debug('Fetching latestGamePatch ...');
     for (const target of this.gameTargets) {
       const outputDir = argvUtils.getArgv()['outputDir'];
-      const gameAllPath = path.join(outputDir, 'akEndfield', 'launcher', 'game', target.dirName, 'all.json');
-      if (!(await Bun.file(gameAllPath).exists())) continue;
+      const gameDir = path.join(outputDir, 'akEndfield', 'launcher', 'game', target.dirName);
+      const patchSubPaths = ['akEndfield', 'launcher', 'game', target.dirName, 'patch'];
 
-      const gameAll = (await Bun.file(gameAllPath).json()) as StoredData<LatestGameResponse>[];
-      const patchAllPath = path.join(outputDir, 'akEndfield', 'launcher', 'game', target.dirName, 'all_patch.json');
-      let patchAll: StoredData<LatestGameResponse>[] = (await Bun.file(patchAllPath).exists())
-        ? await Bun.file(patchAllPath).json()
-        : [];
+      const gameAll = await readHistoryEntries<LatestGameResponse>(gameDir);
+      if (gameAll.length === 0) continue;
+
+      const legacyPatchPath = path.join(gameDir, 'all_patch.json');
+      if (await Bun.file(legacyPatchPath).exists()) {
+        const legacyPatch = await readHistoryEntries<LatestGameResponse>(gameDir, 'all_patch.json');
+        for (const e of legacyPatch) {
+          await saveResultWithHistory(
+            patchSubPaths,
+            null,
+            { req: e.req, rsp: e.rsp },
+            {
+              saveLatest: false,
+              ignoreRules: DIFF_IGNORE_RULES,
+            },
+          );
+        }
+        await unlink(legacyPatchPath);
+      }
 
       const versionList = [...new Set(gameAll.map((e) => e.rsp.version))].sort((a, b) => semver.compare(b, a)).slice(1);
-      let needWrite = false;
+      let patchSaveChain: Promise<void> = Promise.resolve();
 
       for (const ver of versionList) {
         for (const paramDiskType of [0, 1] as const) {
@@ -126,7 +139,8 @@ export class Archiver {
                 paramPatchEnc,
                 target.region,
               );
-              if (!rsp.patch) return;
+              const patch = rsp.patch;
+              if (!patch) return;
 
               const prettyRsp = {
                 req: {
@@ -142,51 +156,45 @@ export class Archiver {
                 rsp,
               };
 
-              const exists = patchAll.some(
-                (e) =>
-                  Object.keys(getObjectDiff({ rsp: e.rsp }, { rsp: prettyRsp.rsp }, DIFF_IGNORE_RULES)).length === 0,
-              );
-
-              if (!exists) {
+              patchSaveChain = patchSaveChain.then(async () => {
+                const appended = await saveResultWithHistory(patchSubPaths, null, prettyRsp, {
+                  saveLatest: false,
+                  ignoreRules: DIFF_IGNORE_RULES,
+                });
+                if (!appended) return;
                 logger.debug(
                   `Fetched latestGamePatch: ${target.region.toUpperCase()}, ${target.name}, v${paramDiskType + 2} fmt, v${rsp.request_version} -> v${
                     rsp.version
-                  }, ${this.formatBytes(parseInt(rsp.patch.total_size) - parseInt(rsp.patch.package_size))}`,
+                  }, ${this.formatBytes(parseInt(patch.total_size) - parseInt(patch.package_size))}`,
                 );
-                patchAll.push({ updatedAt: DateTime.now().toISO(), ...prettyRsp });
-                needWrite = true;
 
                 const subChns = appConfig.network.api.akEndfield.subChannel;
                 if (
                   [subChns.cnWinRel, subChns.cnWinRelBilibili, subChns.osWinRel].includes(target.subChannel) &&
                   paramDiskType === 0
                 ) {
-                  rsp.patch.patches.forEach((e) =>
+                  patch.patches.forEach((e) =>
                     this.queueAssetForMirroring(
                       e.url,
                       new URL(e.url).pathname.split('/').filter(Boolean).slice(-5).join('_'),
                     ),
                   );
                 }
-              }
+              });
             });
           }
         }
       }
 
       await this.networkQueue.onIdle();
-
-      if (needWrite) {
-        await Bun.write(patchAllPath, JSON.stringify(patchAll, null, 2));
-      }
+      await patchSaveChain;
     }
 
     // Download v2 patch info
     for (const target of this.gameTargets) {
       const outputDir = argvUtils.getArgv()['outputDir'];
-      const patchAllPath = path.join(outputDir, 'akEndfield', 'launcher', 'game', target.dirName, 'all_patch.json');
-      if (!(await Bun.file(patchAllPath).exists())) continue;
-      const patchAll: StoredData<LatestGameResponse>[] = await Bun.file(patchAllPath).json();
+      const patchDir = path.join(outputDir, 'akEndfield', 'launcher', 'game', target.dirName, 'patch');
+      const patchAll = await readHistoryEntries<LatestGameResponse>(patchDir);
       for (const e of patchAll) {
         if (e.rsp.patch?.v2_patch_info_url) {
           await downloadRawFile(e.rsp.patch.v2_patch_info_url);
@@ -220,10 +228,11 @@ export class Archiver {
 
     for (const target of uniqueTargets) {
       const outputDir = argvUtils.getArgv()['outputDir'];
-      const gameAllPath = path.join(outputDir, 'akEndfield', 'launcher', 'game', String(target.channel), 'all.json');
-      if (!(await Bun.file(gameAllPath).exists())) continue;
+      const gameDir = path.join(outputDir, 'akEndfield', 'launcher', 'game', String(target.channel));
+      const gameAll = await readHistoryEntries<LatestGameResponse>(gameDir);
+      if (gameAll.length === 0) continue;
 
-      const versionInfos = ((await Bun.file(gameAllPath).json()) as StoredData<LatestGameResponse>[])
+      const versionInfos = gameAll
         .map((e) => e.rsp)
         .map((r) => ({
           version: r.version,
@@ -300,19 +309,15 @@ export class Archiver {
     const resourceUrls = new Set<string>();
     for (const target of uniqueTargets) {
       for (const platform of platforms) {
-        const resAllPath = path.join(
+        const resDir = path.join(
           outputDir,
           'akEndfield',
           'launcher',
           'game_resources',
           String(target.channel),
           platform,
-          'all.json',
         );
-        const file = Bun.file(resAllPath);
-        if (!(await file.exists())) continue;
-
-        const resAll = (await file.json()) as StoredData<LatestGameResourcesResponse>[];
+        const resAll = await readHistoryEntries<LatestGameResourcesResponse>(resDir);
         for (const entry of resAll) {
           for (const res of entry.rsp.resources) {
             const fileNames = res.name.includes('main')
@@ -343,7 +348,7 @@ export class Archiver {
     for (const target of this.gameTargets) {
       for (const lang of webLangs) {
         for (const config of webConfigs) {
-          const allPath = path.join(
+          const dir = path.join(
             outputDir,
             'akEndfield',
             'launcher',
@@ -351,12 +356,8 @@ export class Archiver {
             String(target.subChannel),
             config.dir,
             lang,
-            'all.json',
           );
-          const file = Bun.file(allPath);
-          if (!(await file.exists())) continue;
-
-          const data = (await file.json()) as StoredData<any>[];
+          const data = await readHistoryEntries<any>(dir);
           for (const entry of data) {
             if (!entry.rsp) continue;
             const urls = config.getUrls(entry.rsp);
@@ -373,7 +374,7 @@ export class Archiver {
       const serverSeg = target.server === null ? 'DEFAULT' : String(target.server);
       for (const typeName of ['game', 'gate'] as const) {
         for (const lang of target.langs) {
-          const allPath = path.join(
+          const dir = path.join(
             outputDir,
             'akEndfield',
             'gameHub',
@@ -382,12 +383,8 @@ export class Archiver {
             serverSeg,
             typeName,
             lang,
-            'all.json',
           );
-          const file = Bun.file(allPath);
-          if (!(await file.exists())) continue;
-
-          const data = (await file.json()) as StoredData<any>[];
+          const data = await readHistoryEntries<any>(dir);
           for (const entry of data) {
             if (!entry.rsp?.data?.list) continue;
             for (const item of entry.rsp.data.list) {
@@ -629,17 +626,8 @@ export class Archiver {
 
     for (const channel of uniqueTargets) {
       for (const platform of platforms) {
-        const apiResAllPath = path.join(
-          outputDir,
-          'akEndfield',
-          'launcher',
-          'game_resources',
-          String(channel),
-          platform,
-          'all.json',
-        );
-        if (!(await Bun.file(apiResAllPath).exists())) continue;
-        const apiResAllRaw = ((await Bun.file(apiResAllPath).json()) as StoredData<LatestGameResourcesResponse>[])
+        const apiResDir = path.join(outputDir, 'akEndfield', 'launcher', 'game_resources', String(channel), platform);
+        const apiResAllRaw = (await readHistoryEntries<LatestGameResourcesResponse>(apiResDir))
           .map((e) => e.rsp.resources)
           .flat();
         const apiResAll = [...new Map(apiResAllRaw.map((e) => [`${e.path}/${e.name}`, e])).values()];
