@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "fr-fr",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:fr-fr",
-      "version": "76e272d2ccf99d03c5eea328dc350dd0",
+      "version": "61a673847012a02457ab2756020baf3d",
       "onlineList": [
+        {
+          "cid": "9848",
+          "version": 1798539226,
+          "needRedDot": true,
+          "needPopup": false
+        },
         {
           "cid": "9841",
           "version": 1796625105,
@@ -208,8 +214,26 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798548300,
+      "updatedAt": 1798549200,
       "list": [
+        {
+          "cid": "9848",
+          "format": "list",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1798549200,
+          "focus": 0,
+          "title": "Guide de la nouvelle version",
+          "header": "Guide de la nouvelle version disponible",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261228/d79c74019600a055fdcc4dc20aa59519.jpg\" data-width=\"1650\" data-height=\"300\"><p>Le Guide de la nouvelle version [La fin du pâle] est disponible. Préinscrivez-vous et consultez le contenu de la nouvelle version pour obtenir au total 2 000 [orobéryls], 10 000 [crédits T], 8 [supports cognitifs de base] et 4 [ensembles INSP d'arme].<br>Période de préinscription et de récupération des récompenses : Du 29 décembre 2026 au 7 janvier 2027 à 4 h (UTC+8)<br><br><strong>▼// Lien de la page<br></strong>Vous pouvez accéder à la page de Guide de la nouvelle version grâce au lien ci-dessous, Endministrator.<br><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://endfield.gryphline.com/version_briefing/latest?u8_token={u8_token}&amp;server={server}\">&gt;&gt;Cliquer pour y aller</a><br><br><strong>▼// Conditions d'obtention des récompenses<br></strong>Connectez-vous à votre compte de jeu depuis la page de Guide de la nouvelle version et terminez la création de votre personnage dans Arknights: Endfield.<br><br><strong>▼// Instructions pour récupérer vos récompenses<br></strong>Récompenses de préinscription : Cliquez sur [Préinscription] sur la page pendant la période de préinscription. Une fois votre préinscription validée, vous recevrez 500 [orobéryls]. Après la mise à jour de la version [La fin du pâle], les 500 [orobéryls] restants vous seront envoyés.<br>Une fois le délai de préinscription dépassé, la page de préinscription sera retirée. Vous ne pourrez plus vous préinscrire ni obtenir les récompenses de préinscription de la période en cours.<br>Récompenses de consultation : Pendant la période de préinscription, consultez le nouveau contenu de version et cliquez sur [Récupérer les récompenses] sur la page pour obtenir vos récompenses. Une fois le délai de récupération dépassé, vous ne pourrez plus récupérer les récompenses de la période en cours.<br>Après avoir réussi à vous préinscrire ou à récupérer vos récompenses, les récompenses correspondantes seront envoyées dans la messagerie en jeu du personnage du compte actuellement connecté. Chaque compte de jeu ne peut recevoir chaque récompense qu'une seule fois dans le cadre d'un Guide de la nouvelle version.<br><br>※ Veuillez consulter la page pour en savoir plus.</p>",
+            "linkType": 1
+          }
+        },
         {
           "cid": "9841",
           "format": "list",
