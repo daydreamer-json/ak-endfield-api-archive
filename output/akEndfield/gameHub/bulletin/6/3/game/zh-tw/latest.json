@@ -18,8 +18,14 @@
       "subChannel": "#DEFAULT",
       "lang": "zh-tw",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:zh-tw",
-      "version": "76e272d2ccf99d03c5eea328dc350dd0",
+      "version": "2892ac59c10597536a3131564b0edba2",
       "onlineList": [
+        {
+          "cid": "8931",
+          "version": 1798512203,
+          "needRedDot": false,
+          "needPopup": false
+        },
         {
           "cid": "9841",
           "version": 1796625105,
@@ -208,8 +214,26 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798254000,
+      "updatedAt": 1798512204,
       "list": [
+        {
+          "cid": "8931",
+          "format": "list",
+          "type": 0,
+          "tab": "updates",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1798509600,
+          "focus": 1,
+          "title": "快速維護更新公告",
+          "header": "12月29日快速維護更新公告",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261228/f593de69a33d3222d82aec1f2ad1b39e.png\" data-width=\"1650\" data-height=\"300\"><p>親愛的管理員：</p><p>伺服器將於2026/12/29 <span style=\"color: rgb(31, 35, 41);\">07</span>:45 - <span style=\"color: rgb(31, 35, 41);\">07</span>:55 (UTC-5)進行快速維護更新，更新期間將強制斷線，無法登入遊戲。更新期間造成不便，敬請見諒。</p><p></p><p>▼//更新内容</p><p><span style=\"color: rgb(0, 0, 0);\">· 更新了後續限時簽到活動「蒼白異動」的相關資源。</span></p><p></p><p>▼//更新補償</p><p>· 緊急理智加強劑 × 1<br></p><p>發放時間：2026/12/29 快速維護更新後 ~ 下個版本更新維護前</p><p>發放條件：2026/12/29 <span style=\"color: rgb(31, 35, 41);\">07</span>:45 (UTC-5)更新前已註冊並建立角色的管理員</p><p>發放說明：開啟【信箱】功能後可領取，信件有效期限為30天，請注意及時領取。</p><p></p><p>感謝管理員對《明日方舟：終末地》長期以來的關注與支持！</p>",
+            "linkType": 1
+          }
+        },
         {
           "cid": "9841",
           "format": "list",
