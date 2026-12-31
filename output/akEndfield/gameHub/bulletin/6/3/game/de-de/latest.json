@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "de-de",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:de-de",
-      "version": "43b213d83f534c1a949f61f9c37a670e",
+      "version": "af8e8d82ab814f1e67acbe429b6c09cc",
       "onlineList": [
         {
           "cid": "9848",
@@ -87,12 +87,6 @@
           "needPopup": false
         },
         {
-          "cid": "3024",
-          "version": 1797917235,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "3025",
           "version": 1797319767,
           "needRedDot": true,
@@ -107,6 +101,12 @@
         {
           "cid": "6411",
           "version": 1795429868,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
+          "cid": "5509",
+          "version": 1798276587,
           "needRedDot": true,
           "needPopup": false
         },
@@ -232,7 +232,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798646400,
+      "updatedAt": 1798689600,
       "list": [
         {
           "cid": "9848",
@@ -436,24 +436,6 @@
           }
         },
         {
-          "cid": "3024",
-          "format": "list",
-          "type": 0,
-          "tab": "updates",
-          "orderType": 1,
-          "orderWeight": 2,
-          "displayType": "rich_text",
-          "startAt": 1797994800,
-          "focus": 0,
-          "title": "Umfrage zur Erfahrung mit der Version",
-          "header": "Umfrage zur Erfahrung mit der Version",
-          "jumpButton": null,
-          "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261222/f372a99cc5f75b1e67734128779d0be7.jpg\" data-width=\"1650\" data-height=\"300\"><p>Geschätzter Endministrator, <br>um deine Eindrücke und dein Feedback zu Arknights: Endfield einzuholen, möchten wir dich zur Teilnahme an einer Umfrage einladen. Bitte schließe die Umfrage deinem Spielerlebnis entsprechend ab und teile deine Gedanken zum Spiel mit uns. Nach dem Abschluss der Umfrage senden wir dir [Oro-Beryll]×300 als Abschlussbelohnung per Nachricht im Spiel. <br><br><strong>▼//Teilnahmeberechtigung für die Umfrage: </strong><br>Schalte die [Mail]-Funktion frei. <br><br><strong>▼//Zeitpunkt der Umfrage-Zustellung: </strong><br>24. Dezember 2026 um 12:00 Uhr (UTC+8)<br><br><strong>▼//So gelangst du zur Umfrage </strong><br>Sobald die Zustellung erfolgt ist, findest du die Umfrage zur Erfahrung mit der Version [Willkommen in der Welt der Pilze] in deiner [Mail]. Klicke auf [Zur Umfrage], um sie auszufüllen und Feedback zu geben. <br>※ Nach dem Absenden der Umfrage kannst du sie nicht nachträglich bearbeiten. Bitte fülle sie sorgfältig aus. <br><br>Damit dein Feedback auch auf dem neuesten Stand ist, verfällt die Umfrage-Mail nach bestimmter Zeit. Die Umfrage dauert ungefähr 3–5 Minuten. Danke für deine Zeit und Geduld. <br><br>Deine Vorschläge helfen uns dabei, das Spiel weiter zu verbessern. Dein Feedback spielt eine wichtige Rolle, um Arknights: Endfield zu einem besseren Erlebnis für alle Endministratoren zu machen. <br><br>Danke noch mal für dein anhaltendes Interesse und deine Unterstützung von Arknights: Endfield, Endministrator!<br></p>",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "3025",
           "format": "list",
           "type": 0,
@@ -504,6 +486,24 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/abda25805308b5ba2576ee3d0b421116.jpg\" data-width=\"1650\" data-height=\"300\"><p>Lieber Endministrator! <br>Während der Laufzeit von [Protokollpass: Pilzwelt] kannst du über das [Protokollpass]-System auf verschiedene Unterstützungen zugreifen, die die Waffeningenieure bereitstellen. Bei der Veröffentlichung jeder Protokollpass-Saison wird die Stufe [Grundversorgung] automatisch freigeschaltet. Erhöhe dein Passlevel, um Belohnungen wie [RK-Genehmigungen: Einfach], [Oro-Berylle], [Kisten des Unerwarteten] und [Fortschrittsmaterialien] zu erhalten. <br>Die Stufe [Originium-Versorgung] kann mit [Origeometrie] freigeschaltet werden und gewährt [RK-Genehmigung: Einfach], [Sticker: Klebrig und süß], [Filter: Goldener Sonnenuntergang] und weitere Belohnungen wie [Waffenvorrat: Pilzwelt], [Origeometrie] und [Verstandsverstärker für den Notfall]. <br>Kaufe die Stufe [Protokoll-Optimierung] und erhalte [Profil: Stadt voll Pilze und Honig], [Profilbildrahmen: Farben nach einem Bissen], [Porträt: Einheimische Pilze] und Bonusbelohnungen wie [Waffenvorrat: Pilzwelt], [Waffenticket] und [Waffenbauplan-Protokoll].<br><br><strong>▼// Verfügbarkeit </strong><br>Während die Version [Willkommen in der Welt der Pilze] aktiv ist<br><br><strong>▼// Teilnahmekriterien </strong><br>Abschluss der Hauptmission [Kapitel I Prozess I: Die Belagerung durchbrechen]<br><br><strong>▼// Details zum Protokollpass </strong><br>· Die Aktivierung des [Protokollpasses] schaltet automatisch die Stufe [Grundversorgung] frei. Du kannst die Stufe [Protokoll-Optimierung] kaufen oder die Stufe [Originium-Versorgung] mit [Origeometrie] freischalten, um dir zusätzliche Belohnungen und einen Pass-EP-Sammelbonus zu sichern. <br>· In jeder Pass-Saison enthalten die Stufen [Originium-Versorgung] und [Protokoll-Optimierung] je einen [Waffenvorrat], mit dem du eine der 6★-Waffen der Saison auswählen und erhalten kannst. [Waffenbauplan-Protokolle] erhöhen das Potenzial von Waffen, die über einen [Waffenvorrat] aus dem Protokollpass erhalten wurden. <br>· Schließe verschiedene Passmissionen ab (manche Missionen sind erst nach der Erfüllung bestimmter Kriterien oder nach einer gewissen Zeit verfügbar) oder erledige [Betriebshandbuch – Tägliche Aufgaben] und hol dir jeden Tag die größtmögliche Anzahl an Aktivitätspunkten, um Pass-EP zu verdienen. Erhöhe dein Passlevel und schalte eine Vielzahl von [Protokollpass]-Belohnungen frei. <br>· Hast du [Originium-Versorgung] oder [Protokoll-Optimierung] freigeschaltet, kannst du auch nach Erreichen des höchsten [Protokollpass]-Levels weiter Pass-EP verdienen. Alle Pass-EP, die du über die Höchstgrenze hinaus verdienst, werden zusammengenommen und für die Freischaltung von [Wiederkehrenden Kisten des Unerwarteten] eingesetzt. Diese Kisten werden bei Erhalt automatisch geöffnet und enthalten eine zufällige [Oro-Beryll]-Belohnung, eine zufällige [Fortschrittsmaterial]-Belohnung und eine zufällige [Verstandsverbrauch-Genehmigung]-Belohnung. <br>· Für das Freischalten der Stufe [Originium-Versorgung] / [Protokoll-Optimierung] des Protokollpasses der Saison erhältst du einen Bonus von je +3 % EP. Die Freischaltung beider Stufen verleiht einen EP-Bonus von +6 %. <br>· Kommt es durch besondere Umstände zu mehreren Käufen von [Protokoll-Optimierung], werden die Belohnungen für diese Stufe nicht kumuliert. Stattdessen erhältst du eine auf dem Kaufwert basierende Menge an [Origeometrie] zurück. <br>· Am Ende der [Protokollpass]-Saison werden sämtliche nicht abgeholten Passlevel-Belohnungen an deinen Posteingang gesendet.<br><br>※ „Asia“-Server-Zeitzone: UTC+8 <br>※ „Americas / Europe“-Server-Zeitzone: UTC-5 <br>※ Die ausführlichen Regeln findest du im Spiel unter [Protokollpass] &gt; [Details zum Protokollpass].<br></p>",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "5509",
+          "format": "list",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 3,
+          "displayType": "rich_text",
+          "startAt": 1798689600,
+          "focus": 0,
+          "title": "Beschleunigungsmissionen jetzt verfügbar",
+          "header": "Beschleunigungsmissionen jetzt verfügbar",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261226/477f9770363a8763c0e1c0a24d8f14d6.jpg\" data-width=\"1650\" data-height=\"300\"><p>Geschätzter Endministrator:<br>[Protokollpass] Beschleunigungsmissionen sind jetzt verfügbar. Schließe alle Beschleunigungsmissionen der aktuellen Pass-Saison ab, um jede Menge zusätzliche Pass-EP zu erhalten.<br><br><strong>▼// Verfügbarkeit</strong><br>31. Dezember 2026 um 04:00 Uhr (Serverzeit) – Vor dem Versions-Update und der Wartung<br><br><strong>▼// Teilnahmekriterien</strong><br>Schließe die Hauptmission [Kapitel I Prozess II: Den Weg freimachen] ab.<br><br><strong>▼// Besondere Hinweise</strong><br>Du kannst weiterhin Pass-EP erhalten, auch wenn du das maximale [Protokollpass]-Level bereits erreicht hast. Pass-EP über der Obergrenze werden weiter gesammelt und bringen dir [Wiederkehrende Kisten des Unerwarteten] als Belohnungen ein. Diese Kisten werden nach Erhalt automatisch geöffnet und enthalten eine zufällige [Oro-Beryll]-Belohnung, eine zufällige [Fortschrittsmaterial]-Belohnung sowie eine zufällige [Verstandsverbrauch-Genehmigung]-Belohnung.<br><br>※ Zeitzone des Servers Asia: UTC+8<br>※ Zeitzone des Servers Americas / Europe: UTC-5<br>※ Weitere Details findest du im Spiel.</p>",
             "linkType": 1
           }
         },
