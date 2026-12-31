@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "ko-kr",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:ko-kr",
-      "version": "95cdcaab6ddc8bf26e14bc72c24524aa",
+      "version": "757dd577b69bd537f801d2e7f59d4b08",
       "onlineList": [
         {
           "cid": "1307",
@@ -159,6 +159,12 @@
           "needPopup": false
         },
         {
+          "cid": "4699",
+          "version": 1798712152,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "6414",
           "version": 1798616633,
           "needRedDot": true,
@@ -167,12 +173,6 @@
         {
           "cid": "1356",
           "version": 1798525761,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "6417",
-          "version": 1797410671,
           "needRedDot": true,
           "needPopup": false
         },
@@ -197,6 +197,12 @@
         {
           "cid": "2198",
           "version": 1795517746,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
+          "cid": "5508",
+          "version": 1798713022,
           "needRedDot": true,
           "needPopup": false
         },
@@ -238,7 +244,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798689600,
+      "updatedAt": 1798714800,
       "list": [
         {
           "cid": "1307",
@@ -659,6 +665,25 @@
           }
         },
         {
+          "cid": "4699",
+          "format": "list",
+          "type": 0,
+          "tab": "news",
+          "orderType": 1,
+          "orderWeight": 4,
+          "displayType": "picture",
+          "startAt": 1798714800,
+          "focus": 0,
+          "title": "토론 참여하면 오로베릴 획득!",
+          "header": "",
+          "jumpButton": null,
+          "data": {
+            "url": "https://web-static.hg-cdn.com/upload/image/20261231/c479fac9b4857ef1827dc0a5481c86bc.png",
+            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2137841744614053799&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2137841744614053799%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DPreviewDiscussion",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "6414",
           "format": "list",
           "type": 0,
@@ -693,25 +718,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261229/b2ffd8fd42fc2e101bfe8d45b7b1b245.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fweb%3Furl%3Dhttps%253A%252F%252Fact.skport.com%252Fmini-game%252Fworkday%253Fheader%253D0%2526hg_media%253Dgame%2526hg_link_campaign%253Dannouncement%2526hg_link_name%253Dworkday",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "6417",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797591600,
-          "focus": 0,
-          "title": "어떤 모습으로 '조각'할까요?",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/1605aa87cba91e447fb3d22311d1c1f2.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
             "linkType": 1
           }
         },
@@ -787,6 +793,25 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261120/e2165129ccc4e65ae65fd5aeb5155150.jpg",
             "link": "https://endfield.gryphline.com/special/discord-binding",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "5508",
+          "format": "list",
+          "type": 0,
+          "tab": "news",
+          "orderType": 1,
+          "orderWeight": 5,
+          "displayType": "picture",
+          "startAt": 1798714800,
+          "focus": 0,
+          "title": "5% 할인 쿠폰 받으러 가기!",
+          "header": "",
+          "jumpButton": null,
+          "data": {
+            "url": "https://web-static.hg-cdn.com/upload/image/20261231/fa6c444e6d78b84bd8fe45d5ead281d4.png",
+            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2137866675119110686&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2137866675119110686%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DTop-up",
             "linkType": 1
           }
         },

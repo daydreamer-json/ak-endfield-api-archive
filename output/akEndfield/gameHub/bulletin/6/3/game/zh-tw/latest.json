@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "zh-tw",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:zh-tw",
-      "version": "af8e8d82ab814f1e67acbe429b6c09cc",
+      "version": "a045481c75c67800a89d7a90f8bdd821",
       "onlineList": [
         {
           "cid": "9848",
@@ -153,6 +153,12 @@
           "needPopup": false
         },
         {
+          "cid": "4699",
+          "version": 1798712152,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "6414",
           "version": 1798616633,
           "needRedDot": true,
@@ -161,12 +167,6 @@
         {
           "cid": "1356",
           "version": 1798525761,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "6417",
-          "version": 1797410671,
           "needRedDot": true,
           "needPopup": false
         },
@@ -191,6 +191,12 @@
         {
           "cid": "2198",
           "version": 1795517746,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
+          "cid": "5508",
+          "version": 1798713022,
           "needRedDot": true,
           "needPopup": false
         },
@@ -232,7 +238,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798689600,
+      "updatedAt": 1798714800,
       "list": [
         {
           "cid": "9848",
@@ -634,6 +640,25 @@
           }
         },
         {
+          "cid": "4699",
+          "format": "list",
+          "type": 0,
+          "tab": "news",
+          "orderType": 1,
+          "orderWeight": 4,
+          "displayType": "picture",
+          "startAt": 1798714800,
+          "focus": 0,
+          "title": "參與討論\\n贏嵌晶玉！",
+          "header": "",
+          "jumpButton": null,
+          "data": {
+            "url": "https://web-static.hg-cdn.com/upload/image/20261231/aa484e325869cefe93d1aff63481309b.png",
+            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2137841744614053799&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2137841744614053799%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DPreviewDiscussion",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "6414",
           "format": "list",
           "type": 0,
@@ -668,25 +693,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261229/206a415285f63a4c086bccf239c395b0.png",
             "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fweb%3Furl%3Dhttps%253A%252F%252Fact.skport.com%252Fmini-game%252Fworkday%253Fheader%253D0%2526hg_media%253Dgame%2526hg_link_campaign%253Dannouncement%2526hg_link_name%253Dworkday",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "6417",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1797591600,
-          "focus": 0,
-          "title": "「刻」\\n成什麼樣子",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261216/4fa36751dd8bbf3f144d309383172d7f.png",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2133095264384056449&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2133095264384056449%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3Dcarve",
             "linkType": 1
           }
         },
@@ -762,6 +768,25 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261120/c97b5c018c5c78cb689cba4c9ed5e92e.jpg",
             "link": "https://endfield.gryphline.com/special/discord-binding",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "5508",
+          "format": "list",
+          "type": 0,
+          "tab": "news",
+          "orderType": 1,
+          "orderWeight": 5,
+          "displayType": "picture",
+          "startAt": 1798714800,
+          "focus": 0,
+          "title": "前往領取\\n5%優惠券！",
+          "header": "",
+          "jumpButton": null,
+          "data": {
+            "url": "https://web-static.hg-cdn.com/upload/image/20261231/bc0bdfa39ce5c20106fa58a0b18308df.png",
+            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fdetail%3Fid%3D2137866675119110686&redirectUrl=https%3A%2F%2Fwww.skport.com%2Farticle%3Fid%3D2137866675119110686%26hg_media%3Dgame%26hg_link_campaign%3Dannouncement%26hg_link_name%3DTop-up",
             "linkType": 1
           }
         },
